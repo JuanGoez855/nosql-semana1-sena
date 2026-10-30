@@ -1,0 +1,117 @@
+[
+  {
+    "_id": "REC-001",
+    "dataset": "S04_UE_V1",
+    "schema_version": {
+      "$numberInt": "1"
+    },
+    "codigo_inventario": " inv-ue-001 ",
+    "nombre": "Portátil de prototipado",
+    "estado": "disponible",
+    "cantidad": {
+      "$numberInt": "1"
+    },
+    "valor_cop": {
+      "$numberDecimal": "2400000.00"
+    },
+    "fecha_adquisicion": {
+      "$date": "2026-08-03T15:00:00Z"
+    },
+    "iniciativa_id": null
+  },
+  {
+    "_id": "REC-002",
+    "dataset": "S04_UE_V1",
+    "schema_version": {
+      "$numberInt": "1"
+    },
+    "codigo_inventario": "INV-UE-002",
+    "nombre": "Impresora de etiquetas",
+    "estado": "disponible",
+    "cantidad": "1",
+    "valor_cop": {
+      "$numberDecimal": "850000.00"
+    },
+    "fecha_adquisicion": {
+      "$date": "2026-08-03T15:00:00Z"
+    },
+    "iniciativa_id": null
+  },
+  {
+    "_id": "REC-003",
+    "dataset": "S04_UE_V1",
+    "schema_version": {
+      "$numberInt": "1"
+    },
+    "codigo_inventario": "INV-UE-002",
+    "nombre": "Kit de sensores",
+    "estado": "disponible",
+    "cantidad": {
+      "$numberInt": "1"
+    },
+    "valor_cop": {
+      "$numberDecimal": "320000.00"
+    },
+    "fecha_adquisicion": {
+      "$date": "2026-08-03T15:00:00Z"
+    },
+    "iniciativa_id": null
+  },
+  {
+    "_id": "REC-004",
+    "dataset": "S04_UE_V1",
+    "schema_version": {
+      "$numberInt": "1"
+    },
+    "codigo_inventario": null,
+    "nombre": "Portátil de prototipado",
+    "estado": "disponible",
+    "cantidad": {
+      "$numberInt": "1"
+    },
+    "valor_cop": {
+      "$numberDecimal": "2400000.00"
+    },
+    "fecha_adquisicion": {
+      "$date": "2026-08-03T15:00:00Z"
+    },
+    "iniciativa_id": null
+  },
+  {
+    "_id": "REC-005",
+    "dataset": "S04_UE_V1",
+    "schema_version": {
+      "$numberInt": "1"
+    },
+    "codigo_inventario": "INV-UE-005",
+    "nombre": "Portátil de prototipado",
+    "estado": "disponible",
+    "cantidad": {
+      "$numberInt": "1"
+    },
+    "valor_cop": {
+      "$numberDecimal": "2400000.00"
+    },
+    "fecha_adquisicion": "31/02/2026",
+    "iniciativa_id": null
+  },
+  {
+    "_id": "REC-006",
+    "dataset": "S04_UE_V1",
+    "schema_version": {
+      "$numberInt": "1"
+    },
+    "nombre": "Portátil de prototipado",
+    "estado": "disponible",
+    "cantidad": {
+      "$numberInt": "1"
+    },
+    "valor_cop": {
+      "$numberDecimal": "2400000.00"
+    },
+    "fecha_adquisicion": {
+      "$date": "2026-08-03T15:00:00Z"
+    },
+    "iniciativa_id": null
+  }
+]
