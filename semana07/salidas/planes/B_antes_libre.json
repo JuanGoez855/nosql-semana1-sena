@@ -1,0 +1,175 @@
+{
+  "resumen": {
+    "corrida": "B_antes_libre",
+    "modo": "libre",
+    "hint": null,
+    "plan": "PROJECTION_SIMPLE <- FETCH <- IXSCAN(_id_)",
+    "nReturned": 124,
+    "totalDocsExamined": 12000,
+    "totalKeysExamined": 12000,
+    "executionTimeMillis": 24,
+    "docsPorResultado": 96.77
+  },
+  "queryPlanner": {
+    "namespace": "emprendimiento_sena_s07.s07_carga_asesorias",
+    "parsedQuery": {
+      "$and": [
+        {
+          "dataset": {
+            "$eq": "S07_UE_EMULADA"
+          }
+        },
+        {
+          "temas": {
+            "$eq": "flujo_de_caja"
+          }
+        }
+      ]
+    },
+    "indexFilterSet": false,
+    "queryHash": "0BB4C65F",
+    "planCacheShapeHash": "0BB4C65F",
+    "planCacheKey": "C3BC0650",
+    "optimizationTimeMillis": 0,
+    "optimizationTimeMicros": 321,
+    "maxIndexedOrSolutionsReached": false,
+    "maxIndexedAndSolutionsReached": false,
+    "maxScansToExplodeReached": false,
+    "prunedSimilarIndexes": false,
+    "winningPlan": {
+      "isCached": false,
+      "stage": "PROJECTION_SIMPLE",
+      "transformBy": {
+        "_id": 1,
+        "iniciativa_id": 1,
+        "temas": 1
+      },
+      "inputStage": {
+        "stage": "FETCH",
+        "filter": {
+          "$and": [
+            {
+              "dataset": {
+                "$eq": "S07_UE_EMULADA"
+              }
+            },
+            {
+              "temas": {
+                "$eq": "flujo_de_caja"
+              }
+            }
+          ]
+        },
+        "nss": "emprendimiento_sena_s07.s07_carga_asesorias",
+        "inputStage": {
+          "stage": "IXSCAN",
+          "nss": "emprendimiento_sena_s07.s07_carga_asesorias",
+          "keyPattern": {
+            "_id": 1
+          },
+          "indexName": "_id_",
+          "isMultiKey": false,
+          "isUnique": true,
+          "isSparse": false,
+          "isPartial": false,
+          "indexVersion": 2,
+          "direction": "forward",
+          "indexBounds": {
+            "_id": [
+              "[MinKey, MaxKey]"
+            ]
+          }
+        }
+      }
+    },
+    "rejectedPlans": []
+  },
+  "executionStats": {
+    "executionSuccess": true,
+    "nReturned": 124,
+    "executionTimeMillis": 24,
+    "executionTimeMicros": 24850,
+    "totalKeysExamined": 12000,
+    "totalDocsExamined": 12000,
+    "executionStages": {
+      "isCached": false,
+      "stage": "PROJECTION_SIMPLE",
+      "nReturned": 124,
+      "executionTimeMillisEstimate": 22,
+      "works": 12001,
+      "advanced": 124,
+      "needTime": 11876,
+      "needYield": 0,
+      "saveState": 2,
+      "restoreState": 2,
+      "isEOF": 1,
+      "transformBy": {
+        "_id": 1,
+        "iniciativa_id": 1,
+        "temas": 1
+      },
+      "inputStage": {
+        "stage": "FETCH",
+        "filter": {
+          "$and": [
+            {
+              "dataset": {
+                "$eq": "S07_UE_EMULADA"
+              }
+            },
+            {
+              "temas": {
+                "$eq": "flujo_de_caja"
+              }
+            }
+          ]
+        },
+        "nReturned": 124,
+        "executionTimeMillisEstimate": 22,
+        "works": 12001,
+        "advanced": 124,
+        "needTime": 11876,
+        "needYield": 0,
+        "saveState": 2,
+        "restoreState": 2,
+        "isEOF": 1,
+        "nss": "emprendimiento_sena_s07.s07_carga_asesorias",
+        "docsExamined": 12000,
+        "alreadyHasObj": 0,
+        "inputStage": {
+          "stage": "IXSCAN",
+          "nReturned": 12000,
+          "executionTimeMillisEstimate": 22,
+          "works": 12001,
+          "advanced": 12000,
+          "needTime": 0,
+          "needYield": 0,
+          "saveState": 2,
+          "restoreState": 2,
+          "isEOF": 1,
+          "nss": "emprendimiento_sena_s07.s07_carga_asesorias",
+          "keyPattern": {
+            "_id": 1
+          },
+          "indexName": "_id_",
+          "isMultiKey": false,
+          "isUnique": true,
+          "isSparse": false,
+          "isPartial": false,
+          "indexVersion": 2,
+          "direction": "forward",
+          "indexBounds": {
+            "_id": [
+              "[MinKey, MaxKey]"
+            ]
+          },
+          "keysExamined": 12000,
+          "seeks": 1,
+          "dupsTested": 0,
+          "dupsDropped": 0,
+          "peakTrackedMemBytes": 0
+        }
+      }
+    }
+  }
+}

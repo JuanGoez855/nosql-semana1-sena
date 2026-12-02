@@ -1,0 +1,203 @@
+{
+  "resumen": {
+    "corrida": "A_antes_natural",
+    "modo": "forzado",
+    "hint": {
+      "$natural": 1
+    },
+    "plan": "SORT <- PROJECTION_SIMPLE <- COLLSCAN",
+    "nReturned": 194,
+    "totalDocsExamined": 12000,
+    "totalKeysExamined": 0,
+    "executionTimeMillis": 13,
+    "docsPorResultado": 61.86
+  },
+  "queryPlanner": {
+    "namespace": "emprendimiento_sena_s07.s07_carga_asesorias",
+    "parsedQuery": {
+      "$and": [
+        {
+          "dataset": {
+            "$eq": "S07_UE_EMULADA"
+          }
+        },
+        {
+          "estado": {
+            "$eq": "programada"
+          }
+        },
+        {
+          "fecha_programada": {
+            "$lt": {
+              "$date": "2026-10-17T13:00:00Z"
+            }
+          }
+        },
+        {
+          "fecha_programada": {
+            "$gte": {
+              "$date": "2026-10-15T13:00:00Z"
+            }
+          }
+        }
+      ]
+    },
+    "indexFilterSet": false,
+    "queryHash": "814B3E98",
+    "planCacheShapeHash": "814B3E98",
+    "planCacheKey": "8FEFAC66",
+    "optimizationTimeMillis": 0,
+    "optimizationTimeMicros": 379,
+    "maxIndexedOrSolutionsReached": false,
+    "maxIndexedAndSolutionsReached": false,
+    "maxScansToExplodeReached": false,
+    "prunedSimilarIndexes": false,
+    "winningPlan": {
+      "isCached": false,
+      "stage": "SORT",
+      "sortPattern": {
+        "fecha_programada": 1,
+        "_id": 1
+      },
+      "memLimit": 104857600,
+      "type": "simple",
+      "inputStage": {
+        "stage": "PROJECTION_SIMPLE",
+        "transformBy": {
+          "_id": 1,
+          "fecha_programada": 1,
+          "iniciativa_id": 1
+        },
+        "inputStage": {
+          "stage": "COLLSCAN",
+          "filter": {
+            "$and": [
+              {
+                "dataset": {
+                  "$eq": "S07_UE_EMULADA"
+                }
+              },
+              {
+                "estado": {
+                  "$eq": "programada"
+                }
+              },
+              {
+                "fecha_programada": {
+                  "$lt": {
+                    "$date": "2026-10-17T13:00:00Z"
+                  }
+                }
+              },
+              {
+                "fecha_programada": {
+                  "$gte": {
+                    "$date": "2026-10-15T13:00:00Z"
+                  }
+                }
+              }
+            ]
+          },
+          "nss": "emprendimiento_sena_s07.s07_carga_asesorias",
+          "direction": "forward"
+        }
+      }
+    },
+    "rejectedPlans": []
+  },
+  "executionStats": {
+    "executionSuccess": true,
+    "nReturned": 194,
+    "executionTimeMillis": 13,
+    "executionTimeMicros": 13409,
+    "totalKeysExamined": 0,
+    "totalDocsExamined": 12000,
+    "executionStages": {
+      "isCached": false,
+      "stage": "SORT",
+      "nReturned": 194,
+      "executionTimeMillisEstimate": 8,
+      "works": 12196,
+      "advanced": 194,
+      "needTime": 12001,
+      "needYield": 0,
+      "saveState": 0,
+      "restoreState": 0,
+      "isEOF": 1,
+      "sortPattern": {
+        "fecha_programada": 1,
+        "_id": 1
+      },
+      "memLimit": 104857600,
+      "type": "simple",
+      "totalDataSizeSorted": 35114,
+      "usedDisk": false,
+      "spills": 0,
+      "spilledRecords": 0,
+      "spilledBytes": 0,
+      "spilledDataStorageSize": 0,
+      "peakTrackedMemBytes": 35114,
+      "inputStage": {
+        "stage": "PROJECTION_SIMPLE",
+        "nReturned": 194,
+        "executionTimeMillisEstimate": 8,
+        "works": 12001,
+        "advanced": 194,
+        "needTime": 11806,
+        "needYield": 0,
+        "saveState": 0,
+        "restoreState": 0,
+        "isEOF": 1,
+        "transformBy": {
+          "_id": 1,
+          "fecha_programada": 1,
+          "iniciativa_id": 1
+        },
+        "inputStage": {
+          "stage": "COLLSCAN",
+          "filter": {
+            "$and": [
+              {
+                "dataset": {
+                  "$eq": "S07_UE_EMULADA"
+                }
+              },
+              {
+                "estado": {
+                  "$eq": "programada"
+                }
+              },
+              {
+                "fecha_programada": {
+                  "$lt": {
+                    "$date": "2026-10-17T13:00:00Z"
+                  }
+                }
+              },
+              {
+                "fecha_programada": {
+                  "$gte": {
+                    "$date": "2026-10-15T13:00:00Z"
+                  }
+                }
+              }
+            ]
+          },
+          "nReturned": 194,
+          "executionTimeMillisEstimate": 8,
+          "works": 12001,
+          "advanced": 194,
+          "needTime": 11806,
+          "needYield": 0,
+          "saveState": 0,
+          "restoreState": 0,
+          "isEOF": 1,
+          "nss": "emprendimiento_sena_s07.s07_carga_asesorias",
+          "direction": "forward",
+          "docsExamined": 12000,
+          "seeks": 0
+        }
+      }
+    }
+  }
+}

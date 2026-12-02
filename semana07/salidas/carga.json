@@ -1,0 +1,41 @@
+{
+  "servidor": "9.0.2",
+  "base": "emprendimiento_sena_s07",
+  "coleccion": "s07_carga_asesorias",
+  "dataset": "S07_UE_EMULADA",
+  "documentos": 12000,
+  "ventanaA": {
+    "$gte": {
+      "$date": "2026-10-15T13:00:00Z"
+    },
+    "$lt": {
+      "$date": "2026-10-17T13:00:00Z"
+    }
+  },
+  "ordenA": {
+    "fecha_programada": 1,
+    "_id": 1
+  },
+  "ordenB": {
+    "_id": 1
+  },
+  "mongosh": "2.13.0",
+  "porEstado": [
+    {
+      "_id": "cancelada",
+      "n": 1800
+    },
+    {
+      "_id": "programada",
+      "n": 3000
+    },
+    {
+      "_id": "realizada",
+      "n": 7200
+    }
+  ],
+  "conFlujoDeCaja": 124,
+  "indices": [
+    "_id_"
+  ]
+}

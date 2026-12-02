@@ -1,0 +1,197 @@
+{
+  "resumen": {
+    "corrida": "A_compuesto_forzado",
+    "modo": "forzado",
+    "hint": "ix_agenda",
+    "plan": "PROJECTION_SIMPLE <- FETCH <- IXSCAN(ix_agenda)",
+    "nReturned": 194,
+    "totalDocsExamined": 194,
+    "totalKeysExamined": 194,
+    "executionTimeMillis": 1,
+    "docsPorResultado": 1
+  },
+  "queryPlanner": {
+    "namespace": "emprendimiento_sena_s07.s07_carga_asesorias",
+    "parsedQuery": {
+      "$and": [
+        {
+          "dataset": {
+            "$eq": "S07_UE_EMULADA"
+          }
+        },
+        {
+          "estado": {
+            "$eq": "programada"
+          }
+        },
+        {
+          "fecha_programada": {
+            "$lt": {
+              "$date": "2026-10-17T13:00:00Z"
+            }
+          }
+        },
+        {
+          "fecha_programada": {
+            "$gte": {
+              "$date": "2026-10-15T13:00:00Z"
+            }
+          }
+        }
+      ]
+    },
+    "indexFilterSet": false,
+    "queryHash": "814B3E98",
+    "planCacheShapeHash": "814B3E98",
+    "planCacheKey": "CFC757D6",
+    "optimizationTimeMillis": 0,
+    "optimizationTimeMicros": 792,
+    "maxIndexedOrSolutionsReached": false,
+    "maxIndexedAndSolutionsReached": false,
+    "maxScansToExplodeReached": false,
+    "prunedSimilarIndexes": false,
+    "winningPlan": {
+      "isCached": false,
+      "stage": "PROJECTION_SIMPLE",
+      "transformBy": {
+        "_id": 1,
+        "fecha_programada": 1,
+        "iniciativa_id": 1
+      },
+      "inputStage": {
+        "stage": "FETCH",
+        "nss": "emprendimiento_sena_s07.s07_carga_asesorias",
+        "inputStage": {
+          "stage": "IXSCAN",
+          "nss": "emprendimiento_sena_s07.s07_carga_asesorias",
+          "keyPattern": {
+            "dataset": 1,
+            "estado": 1,
+            "fecha_programada": 1,
+            "_id": 1
+          },
+          "indexName": "ix_agenda",
+          "isMultiKey": false,
+          "multiKeyPaths": {
+            "dataset": [],
+            "estado": [],
+            "fecha_programada": [],
+            "_id": []
+          },
+          "isUnique": false,
+          "isSparse": false,
+          "isPartial": false,
+          "indexVersion": 2,
+          "direction": "forward",
+          "indexBounds": {
+            "dataset": [
+              "[\"S07_UE_EMULADA\", \"S07_UE_EMULADA\"]"
+            ],
+            "estado": [
+              "[\"programada\", \"programada\"]"
+            ],
+            "fecha_programada": [
+              "[new Date(1792069200000), new Date(1792242000000))"
+            ],
+            "_id": [
+              "[MinKey, MaxKey]"
+            ]
+          }
+        }
+      }
+    },
+    "rejectedPlans": []
+  },
+  "executionStats": {
+    "executionSuccess": true,
+    "nReturned": 194,
+    "executionTimeMillis": 1,
+    "executionTimeMicros": 1839,
+    "totalKeysExamined": 194,
+    "totalDocsExamined": 194,
+    "executionStages": {
+      "isCached": false,
+      "stage": "PROJECTION_SIMPLE",
+      "nReturned": 194,
+      "executionTimeMillisEstimate": 1,
+      "works": 195,
+      "advanced": 194,
+      "needTime": 0,
+      "needYield": 0,
+      "saveState": 0,
+      "restoreState": 0,
+      "isEOF": 1,
+      "transformBy": {
+        "_id": 1,
+        "fecha_programada": 1,
+        "iniciativa_id": 1
+      },
+      "inputStage": {
+        "stage": "FETCH",
+        "nReturned": 194,
+        "executionTimeMillisEstimate": 0,
+        "works": 195,
+        "advanced": 194,
+        "needTime": 0,
+        "needYield": 0,
+        "saveState": 0,
+        "restoreState": 0,
+        "isEOF": 1,
+        "nss": "emprendimiento_sena_s07.s07_carga_asesorias",
+        "docsExamined": 194,
+        "alreadyHasObj": 0,
+        "inputStage": {
+          "stage": "IXSCAN",
+          "nReturned": 194,
+          "executionTimeMillisEstimate": 0,
+          "works": 195,
+          "advanced": 194,
+          "needTime": 0,
+          "needYield": 0,
+          "saveState": 0,
+          "restoreState": 0,
+          "isEOF": 1,
+          "nss": "emprendimiento_sena_s07.s07_carga_asesorias",
+          "keyPattern": {
+            "dataset": 1,
+            "estado": 1,
+            "fecha_programada": 1,
+            "_id": 1
+          },
+          "indexName": "ix_agenda",
+          "isMultiKey": false,
+          "multiKeyPaths": {
+            "dataset": [],
+            "estado": [],
+            "fecha_programada": [],
+            "_id": []
+          },
+          "isUnique": false,
+          "isSparse": false,
+          "isPartial": false,
+          "indexVersion": 2,
+          "direction": "forward",
+          "indexBounds": {
+            "dataset": [
+              "[\"S07_UE_EMULADA\", \"S07_UE_EMULADA\"]"
+            ],
+            "estado": [
+              "[\"programada\", \"programada\"]"
+            ],
+            "fecha_programada": [
+              "[new Date(1792069200000), new Date(1792242000000))"
+            ],
+            "_id": [
+              "[MinKey, MaxKey]"
+            ]
+          },
+          "keysExamined": 194,
+          "seeks": 1,
+          "dupsTested": 0,
+          "dupsDropped": 0,
+          "peakTrackedMemBytes": 0
+        }
+      }
+    }
+  }
+}

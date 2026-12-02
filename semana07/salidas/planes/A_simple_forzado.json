@@ -1,0 +1,229 @@
+{
+  "resumen": {
+    "corrida": "A_simple_forzado",
+    "modo": "forzado",
+    "hint": "ix_fecha",
+    "plan": "SORT <- PROJECTION_SIMPLE <- FETCH <- IXSCAN(ix_fecha)",
+    "nReturned": 194,
+    "totalDocsExamined": 768,
+    "totalKeysExamined": 768,
+    "executionTimeMillis": 3,
+    "docsPorResultado": 3.96
+  },
+  "queryPlanner": {
+    "namespace": "emprendimiento_sena_s07.s07_carga_asesorias",
+    "parsedQuery": {
+      "$and": [
+        {
+          "dataset": {
+            "$eq": "S07_UE_EMULADA"
+          }
+        },
+        {
+          "estado": {
+            "$eq": "programada"
+          }
+        },
+        {
+          "fecha_programada": {
+            "$lt": {
+              "$date": "2026-10-17T13:00:00Z"
+            }
+          }
+        },
+        {
+          "fecha_programada": {
+            "$gte": {
+              "$date": "2026-10-15T13:00:00Z"
+            }
+          }
+        }
+      ]
+    },
+    "indexFilterSet": false,
+    "queryHash": "814B3E98",
+    "planCacheShapeHash": "814B3E98",
+    "planCacheKey": "CFC757D6",
+    "optimizationTimeMillis": 0,
+    "optimizationTimeMicros": 407,
+    "maxIndexedOrSolutionsReached": false,
+    "maxIndexedAndSolutionsReached": false,
+    "maxScansToExplodeReached": false,
+    "prunedSimilarIndexes": false,
+    "winningPlan": {
+      "isCached": false,
+      "stage": "SORT",
+      "sortPattern": {
+        "fecha_programada": 1,
+        "_id": 1
+      },
+      "memLimit": 104857600,
+      "type": "simple",
+      "inputStage": {
+        "stage": "PROJECTION_SIMPLE",
+        "transformBy": {
+          "_id": 1,
+          "fecha_programada": 1,
+          "iniciativa_id": 1
+        },
+        "inputStage": {
+          "stage": "FETCH",
+          "filter": {
+            "$and": [
+              {
+                "dataset": {
+                  "$eq": "S07_UE_EMULADA"
+                }
+              },
+              {
+                "estado": {
+                  "$eq": "programada"
+                }
+              }
+            ]
+          },
+          "nss": "emprendimiento_sena_s07.s07_carga_asesorias",
+          "inputStage": {
+            "stage": "IXSCAN",
+            "nss": "emprendimiento_sena_s07.s07_carga_asesorias",
+            "keyPattern": {
+              "fecha_programada": 1
+            },
+            "indexName": "ix_fecha",
+            "isMultiKey": false,
+            "multiKeyPaths": {
+              "fecha_programada": []
+            },
+            "isUnique": false,
+            "isSparse": false,
+            "isPartial": false,
+            "indexVersion": 2,
+            "direction": "forward",
+            "indexBounds": {
+              "fecha_programada": [
+                "[new Date(1792069200000), new Date(1792242000000))"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "rejectedPlans": []
+  },
+  "executionStats": {
+    "executionSuccess": true,
+    "nReturned": 194,
+    "executionTimeMillis": 3,
+    "executionTimeMicros": 3093,
+    "totalKeysExamined": 768,
+    "totalDocsExamined": 768,
+    "executionStages": {
+      "isCached": false,
+      "stage": "SORT",
+      "nReturned": 194,
+      "executionTimeMillisEstimate": 0,
+      "works": 964,
+      "advanced": 194,
+      "needTime": 769,
+      "needYield": 0,
+      "saveState": 0,
+      "restoreState": 0,
+      "isEOF": 1,
+      "sortPattern": {
+        "fecha_programada": 1,
+        "_id": 1
+      },
+      "memLimit": 104857600,
+      "type": "simple",
+      "totalDataSizeSorted": 35114,
+      "usedDisk": false,
+      "spills": 0,
+      "spilledRecords": 0,
+      "spilledBytes": 0,
+      "spilledDataStorageSize": 0,
+      "peakTrackedMemBytes": 35114,
+      "inputStage": {
+        "stage": "PROJECTION_SIMPLE",
+        "nReturned": 194,
+        "executionTimeMillisEstimate": 0,
+        "works": 769,
+        "advanced": 194,
+        "needTime": 574,
+        "needYield": 0,
+        "saveState": 0,
+        "restoreState": 0,
+        "isEOF": 1,
+        "transformBy": {
+          "_id": 1,
+          "fecha_programada": 1,
+          "iniciativa_id": 1
+        },
+        "inputStage": {
+          "stage": "FETCH",
+          "filter": {
+            "$and": [
+              {
+                "dataset": {
+                  "$eq": "S07_UE_EMULADA"
+                }
+              },
+              {
+                "estado": {
+                  "$eq": "programada"
+                }
+              }
+            ]
+          },
+          "nReturned": 194,
+          "executionTimeMillisEstimate": 0,
+          "works": 769,
+          "advanced": 194,
+          "needTime": 574,
+          "needYield": 0,
+          "saveState": 0,
+          "restoreState": 0,
+          "isEOF": 1,
+          "nss": "emprendimiento_sena_s07.s07_carga_asesorias",
+          "docsExamined": 768,
+          "alreadyHasObj": 0,
+          "inputStage": {
+            "stage": "IXSCAN",
+            "nReturned": 768,
+            "executionTimeMillisEstimate": 0,
+            "works": 769,
+            "advanced": 768,
+            "needTime": 0,
+            "needYield": 0,
+            "saveState": 0,
+            "restoreState": 0,
+            "isEOF": 1,
+            "nss": "emprendimiento_sena_s07.s07_carga_asesorias",
+            "keyPattern": {
+              "fecha_programada": 1
+            },
+            "indexName": "ix_fecha",
+            "isMultiKey": false,
+            "multiKeyPaths": {
+              "fecha_programada": []
+            },
+            "isUnique": false,
+            "isSparse": false,
+            "isPartial": false,
+            "indexVersion": 2,
+            "direction": "forward",
+            "indexBounds": {
+              "fecha_programada": [
+                "[new Date(1792069200000), new Date(1792242000000))"
+              ]
+            },
+            "keysExamined": 768,
+            "seeks": 1,
+            "dupsTested": 0,
+            "dupsDropped": 0,
+            "peakTrackedMemBytes": 0
+          }
+        }
+      }
+    }
+  }
+}

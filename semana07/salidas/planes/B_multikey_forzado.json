@@ -1,0 +1,199 @@
+{
+  "resumen": {
+    "corrida": "B_multikey_forzado",
+    "modo": "forzado",
+    "hint": "ix_temas",
+    "plan": "SORT <- PROJECTION_SIMPLE <- FETCH <- IXSCAN(ix_temas)",
+    "nReturned": 124,
+    "totalDocsExamined": 124,
+    "totalKeysExamined": 124,
+    "executionTimeMillis": 1,
+    "docsPorResultado": 1
+  },
+  "queryPlanner": {
+    "namespace": "emprendimiento_sena_s07.s07_carga_asesorias",
+    "parsedQuery": {
+      "$and": [
+        {
+          "dataset": {
+            "$eq": "S07_UE_EMULADA"
+          }
+        },
+        {
+          "temas": {
+            "$eq": "flujo_de_caja"
+          }
+        }
+      ]
+    },
+    "indexFilterSet": false,
+    "queryHash": "0BB4C65F",
+    "planCacheShapeHash": "0BB4C65F",
+    "planCacheKey": "65DFA85A",
+    "optimizationTimeMillis": 0,
+    "optimizationTimeMicros": 373,
+    "maxIndexedOrSolutionsReached": false,
+    "maxIndexedAndSolutionsReached": false,
+    "maxScansToExplodeReached": false,
+    "prunedSimilarIndexes": false,
+    "winningPlan": {
+      "isCached": false,
+      "stage": "SORT",
+      "sortPattern": {
+        "_id": 1
+      },
+      "memLimit": 104857600,
+      "type": "simple",
+      "inputStage": {
+        "stage": "PROJECTION_SIMPLE",
+        "transformBy": {
+          "_id": 1,
+          "iniciativa_id": 1,
+          "temas": 1
+        },
+        "inputStage": {
+          "stage": "FETCH",
+          "filter": {
+            "dataset": {
+              "$eq": "S07_UE_EMULADA"
+            }
+          },
+          "nss": "emprendimiento_sena_s07.s07_carga_asesorias",
+          "inputStage": {
+            "stage": "IXSCAN",
+            "nss": "emprendimiento_sena_s07.s07_carga_asesorias",
+            "keyPattern": {
+              "temas": 1
+            },
+            "indexName": "ix_temas",
+            "isMultiKey": true,
+            "multiKeyPaths": {
+              "temas": [
+                "temas"
+              ]
+            },
+            "isUnique": false,
+            "isSparse": false,
+            "isPartial": false,
+            "indexVersion": 2,
+            "direction": "forward",
+            "indexBounds": {
+              "temas": [
+                "[\"flujo_de_caja\", \"flujo_de_caja\"]"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "rejectedPlans": []
+  },
+  "executionStats": {
+    "executionSuccess": true,
+    "nReturned": 124,
+    "executionTimeMillis": 1,
+    "executionTimeMicros": 1900,
+    "totalKeysExamined": 124,
+    "totalDocsExamined": 124,
+    "executionStages": {
+      "isCached": false,
+      "stage": "SORT",
+      "nReturned": 124,
+      "executionTimeMillisEstimate": 0,
+      "works": 250,
+      "advanced": 124,
+      "needTime": 125,
+      "needYield": 0,
+      "saveState": 0,
+      "restoreState": 0,
+      "isEOF": 1,
+      "sortPattern": {
+        "_id": 1
+      },
+      "memLimit": 104857600,
+      "type": "simple",
+      "totalDataSizeSorted": 17112,
+      "usedDisk": false,
+      "spills": 0,
+      "spilledRecords": 0,
+      "spilledBytes": 0,
+      "spilledDataStorageSize": 0,
+      "peakTrackedMemBytes": 17112,
+      "inputStage": {
+        "stage": "PROJECTION_SIMPLE",
+        "nReturned": 124,
+        "executionTimeMillisEstimate": 0,
+        "works": 125,
+        "advanced": 124,
+        "needTime": 0,
+        "needYield": 0,
+        "saveState": 0,
+        "restoreState": 0,
+        "isEOF": 1,
+        "transformBy": {
+          "_id": 1,
+          "iniciativa_id": 1,
+          "temas": 1
+        },
+        "inputStage": {
+          "stage": "FETCH",
+          "filter": {
+            "dataset": {
+              "$eq": "S07_UE_EMULADA"
+            }
+          },
+          "nReturned": 124,
+          "executionTimeMillisEstimate": 0,
+          "works": 125,
+          "advanced": 124,
+          "needTime": 0,
+          "needYield": 0,
+          "saveState": 0,
+          "restoreState": 0,
+          "isEOF": 1,
+          "nss": "emprendimiento_sena_s07.s07_carga_asesorias",
+          "docsExamined": 124,
+          "alreadyHasObj": 0,
+          "inputStage": {
+            "stage": "IXSCAN",
+            "nReturned": 124,
+            "executionTimeMillisEstimate": 0,
+            "works": 125,
+            "advanced": 124,
+            "needTime": 0,
+            "needYield": 0,
+            "saveState": 0,
+            "restoreState": 0,
+            "isEOF": 1,
+            "nss": "emprendimiento_sena_s07.s07_carga_asesorias",
+            "keyPattern": {
+              "temas": 1
+            },
+            "indexName": "ix_temas",
+            "isMultiKey": true,
+            "multiKeyPaths": {
+              "temas": [
+                "temas"
+              ]
+            },
+            "isUnique": false,
+            "isSparse": false,
+            "isPartial": false,
+            "indexVersion": 2,
+            "direction": "forward",
+            "indexBounds": {
+              "temas": [
+                "[\"flujo_de_caja\", \"flujo_de_caja\"]"
+              ]
+            },
+            "keysExamined": 124,
+            "seeks": 1,
+            "dupsTested": 124,
+            "dupsDropped": 0,
+            "peakTrackedMemBytes": 1246
+          }
+        }
+      }
+    }
+  }
+}

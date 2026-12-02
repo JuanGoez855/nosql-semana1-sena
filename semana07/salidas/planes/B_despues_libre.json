@@ -1,0 +1,309 @@
+{
+  "resumen": {
+    "corrida": "B_despues_libre",
+    "modo": "libre",
+    "hint": null,
+    "plan": "SORT <- PROJECTION_SIMPLE <- FETCH <- IXSCAN(ix_temas)",
+    "nReturned": 124,
+    "totalDocsExamined": 124,
+    "totalKeysExamined": 124,
+    "executionTimeMillis": 13,
+    "docsPorResultado": 1
+  },
+  "queryPlanner": {
+    "namespace": "emprendimiento_sena_s07.s07_carga_asesorias",
+    "parsedQuery": {
+      "$and": [
+        {
+          "dataset": {
+            "$eq": "S07_UE_EMULADA"
+          }
+        },
+        {
+          "temas": {
+            "$eq": "flujo_de_caja"
+          }
+        }
+      ]
+    },
+    "indexFilterSet": false,
+    "queryHash": "0BB4C65F",
+    "planCacheShapeHash": "0BB4C65F",
+    "planCacheKey": "65DFA85A",
+    "optimizationTimeMillis": 13,
+    "optimizationTimeMicros": 13522,
+    "maxIndexedOrSolutionsReached": false,
+    "maxIndexedAndSolutionsReached": false,
+    "maxScansToExplodeReached": false,
+    "prunedSimilarIndexes": false,
+    "winningPlan": {
+      "isCached": false,
+      "stage": "SORT",
+      "sortPattern": {
+        "_id": 1
+      },
+      "memLimit": 104857600,
+      "type": "simple",
+      "inputStage": {
+        "stage": "PROJECTION_SIMPLE",
+        "transformBy": {
+          "_id": 1,
+          "iniciativa_id": 1,
+          "temas": 1
+        },
+        "inputStage": {
+          "stage": "FETCH",
+          "filter": {
+            "dataset": {
+              "$eq": "S07_UE_EMULADA"
+            }
+          },
+          "nss": "emprendimiento_sena_s07.s07_carga_asesorias",
+          "inputStage": {
+            "stage": "IXSCAN",
+            "nss": "emprendimiento_sena_s07.s07_carga_asesorias",
+            "keyPattern": {
+              "temas": 1
+            },
+            "indexName": "ix_temas",
+            "isMultiKey": true,
+            "multiKeyPaths": {
+              "temas": [
+                "temas"
+              ]
+            },
+            "isUnique": false,
+            "isSparse": false,
+            "isPartial": false,
+            "indexVersion": 2,
+            "direction": "forward",
+            "indexBounds": {
+              "temas": [
+                "[\"flujo_de_caja\", \"flujo_de_caja\"]"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "rejectedPlans": [
+      {
+        "isCached": false,
+        "stage": "SORT",
+        "sortPattern": {
+          "_id": 1
+        },
+        "memLimit": 104857600,
+        "type": "simple",
+        "inputStage": {
+          "stage": "PROJECTION_SIMPLE",
+          "transformBy": {
+            "_id": 1,
+            "iniciativa_id": 1,
+            "temas": 1
+          },
+          "inputStage": {
+            "stage": "FETCH",
+            "filter": {
+              "temas": {
+                "$eq": "flujo_de_caja"
+              }
+            },
+            "nss": "emprendimiento_sena_s07.s07_carga_asesorias",
+            "inputStage": {
+              "stage": "IXSCAN",
+              "nss": "emprendimiento_sena_s07.s07_carga_asesorias",
+              "keyPattern": {
+                "dataset": 1,
+                "estado": 1,
+                "fecha_programada": 1,
+                "_id": 1
+              },
+              "indexName": "ix_agenda",
+              "isMultiKey": false,
+              "multiKeyPaths": {
+                "dataset": [],
+                "estado": [],
+                "fecha_programada": [],
+                "_id": []
+              },
+              "isUnique": false,
+              "isSparse": false,
+              "isPartial": false,
+              "indexVersion": 2,
+              "direction": "forward",
+              "indexBounds": {
+                "dataset": [
+                  "[\"S07_UE_EMULADA\", \"S07_UE_EMULADA\"]"
+                ],
+                "estado": [
+                  "[MinKey, MaxKey]"
+                ],
+                "fecha_programada": [
+                  "[MinKey, MaxKey]"
+                ],
+                "_id": [
+                  "[MinKey, MaxKey]"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "isCached": false,
+        "stage": "PROJECTION_SIMPLE",
+        "transformBy": {
+          "_id": 1,
+          "iniciativa_id": 1,
+          "temas": 1
+        },
+        "inputStage": {
+          "stage": "FETCH",
+          "filter": {
+            "$and": [
+              {
+                "dataset": {
+                  "$eq": "S07_UE_EMULADA"
+                }
+              },
+              {
+                "temas": {
+                  "$eq": "flujo_de_caja"
+                }
+              }
+            ]
+          },
+          "nss": "emprendimiento_sena_s07.s07_carga_asesorias",
+          "inputStage": {
+            "stage": "IXSCAN",
+            "nss": "emprendimiento_sena_s07.s07_carga_asesorias",
+            "keyPattern": {
+              "_id": 1
+            },
+            "indexName": "_id_",
+            "isMultiKey": false,
+            "isUnique": true,
+            "isSparse": false,
+            "isPartial": false,
+            "indexVersion": 2,
+            "direction": "forward",
+            "indexBounds": {
+              "_id": [
+                "[MinKey, MaxKey]"
+              ]
+            }
+          }
+        }
+      }
+    ]
+  },
+  "executionStats": {
+    "executionSuccess": true,
+    "nReturned": 124,
+    "executionTimeMillis": 13,
+    "executionTimeMicros": 13849,
+    "totalKeysExamined": 124,
+    "totalDocsExamined": 124,
+    "executionStages": {
+      "isCached": false,
+      "stage": "SORT",
+      "nReturned": 124,
+      "executionTimeMillisEstimate": 10,
+      "works": 250,
+      "advanced": 124,
+      "needTime": 125,
+      "needYield": 0,
+      "saveState": 1,
+      "restoreState": 1,
+      "isEOF": 1,
+      "sortPattern": {
+        "_id": 1
+      },
+      "memLimit": 104857600,
+      "type": "simple",
+      "totalDataSizeSorted": 17112,
+      "usedDisk": false,
+      "spills": 0,
+      "spilledRecords": 0,
+      "spilledBytes": 0,
+      "spilledDataStorageSize": 0,
+      "peakTrackedMemBytes": 17112,
+      "inputStage": {
+        "stage": "PROJECTION_SIMPLE",
+        "nReturned": 124,
+        "executionTimeMillisEstimate": 10,
+        "works": 125,
+        "advanced": 124,
+        "needTime": 0,
+        "needYield": 0,
+        "saveState": 1,
+        "restoreState": 1,
+        "isEOF": 1,
+        "transformBy": {
+          "_id": 1,
+          "iniciativa_id": 1,
+          "temas": 1
+        },
+        "inputStage": {
+          "stage": "FETCH",
+          "filter": {
+            "dataset": {
+              "$eq": "S07_UE_EMULADA"
+            }
+          },
+          "nReturned": 124,
+          "executionTimeMillisEstimate": 10,
+          "works": 125,
+          "advanced": 124,
+          "needTime": 0,
+          "needYield": 0,
+          "saveState": 1,
+          "restoreState": 1,
+          "isEOF": 1,
+          "nss": "emprendimiento_sena_s07.s07_carga_asesorias",
+          "docsExamined": 124,
+          "alreadyHasObj": 0,
+          "inputStage": {
+            "stage": "IXSCAN",
+            "nReturned": 124,
+            "executionTimeMillisEstimate": 10,
+            "works": 125,
+            "advanced": 124,
+            "needTime": 0,
+            "needYield": 0,
+            "saveState": 1,
+            "restoreState": 1,
+            "isEOF": 1,
+            "nss": "emprendimiento_sena_s07.s07_carga_asesorias",
+            "keyPattern": {
+              "temas": 1
+            },
+            "indexName": "ix_temas",
+            "isMultiKey": true,
+            "multiKeyPaths": {
+              "temas": [
+                "temas"
+              ]
+            },
+            "isUnique": false,
+            "isSparse": false,
+            "isPartial": false,
+            "indexVersion": 2,
+            "direction": "forward",
+            "indexBounds": {
+              "temas": [
+                "[\"flujo_de_caja\", \"flujo_de_caja\"]"
+              ]
+            },
+            "keysExamined": 124,
+            "seeks": 1,
+            "dupsTested": 124,
+            "dupsDropped": 0,
+            "peakTrackedMemBytes": 1246
+          }
+        }
+      }
+    }
+  }
+}

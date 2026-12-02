@@ -1,0 +1,100 @@
+{
+  "paginas12": {
+    "tam": {
+      "$numberInt": "7"
+    },
+    "pagina1": [
+      "BEN-05380",
+      "BEN-05381",
+      "BEN-05382",
+      "BEN-05383",
+      "BEN-05384",
+      "BEN-05400",
+      "BEN-05401"
+    ],
+    "token": {
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792074600000"
+        }
+      },
+      "_id": "BEN-05401"
+    },
+    "pagina2": [
+      "BEN-05402",
+      "BEN-05403",
+      "BEN-05404",
+      "BEN-05420",
+      "BEN-05421",
+      "BEN-05422",
+      "BEN-05423"
+    ],
+    "ultimoDePagina1": "BEN-05401",
+    "primeroDePagina2": "BEN-05402",
+    "mismaFechaEnElLimite": true,
+    "citasEmpatadasEnPagina2": [
+      "BEN-05402",
+      "BEN-05403"
+    ],
+    "coincideConSkip": true,
+    "sinDuplicados": true,
+    "defectoSoloFecha": {
+      "pagina2": [
+        "BEN-05404",
+        "BEN-05420",
+        "BEN-05421",
+        "BEN-05422",
+        "BEN-05423",
+        "BEN-05424",
+        "BEN-05440"
+      ],
+      "citasPerdidas": [
+        "BEN-05402",
+        "BEN-05403"
+      ]
+    }
+  },
+  "profunda": {
+    "pagina": {
+      "$numberInt": "20"
+    },
+    "tokenUsado": {
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792187100000"
+        }
+      },
+      "_id": "BEN-05902"
+    },
+    "desplazamiento": {
+      "$numberInt": "133"
+    },
+    "orden": {
+      "fecha_programada": {
+        "$numberInt": "1"
+      },
+      "_id": {
+        "$numberInt": "1"
+      }
+    },
+    "porRango": [
+      "BEN-05903",
+      "BEN-05904",
+      "BEN-05920",
+      "BEN-05921",
+      "BEN-05922",
+      "BEN-05923",
+      "BEN-05924"
+    ],
+    "conSkip": [
+      "BEN-05903",
+      "BEN-05904",
+      "BEN-05920",
+      "BEN-05921",
+      "BEN-05922",
+      "BEN-05923",
+      "BEN-05924"
+    ],
+    "coinciden": true
+  }
+}

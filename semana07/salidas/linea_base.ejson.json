@@ -1,0 +1,2778 @@
+{
+  "meta": {
+    "servidor": "9.0.2",
+    "base": "emprendimiento_sena_s07",
+    "coleccion": "s07_carga_asesorias",
+    "dataset": "S07_UE_EMULADA",
+    "documentos": {
+      "$numberInt": "12000"
+    },
+    "ventanaA": {
+      "$gte": {
+        "$date": {
+          "$numberLong": "1792069200000"
+        }
+      },
+      "$lt": {
+        "$date": {
+          "$numberLong": "1792242000000"
+        }
+      }
+    },
+    "ordenA": {
+      "fecha_programada": {
+        "$numberInt": "1"
+      },
+      "_id": {
+        "$numberInt": "1"
+      }
+    },
+    "ordenB": {
+      "_id": {
+        "$numberInt": "1"
+      }
+    }
+  },
+  "A": [
+    {
+      "_id": "BEN-05380",
+      "iniciativa_id": "INI-011",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792070100000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05381",
+      "iniciativa_id": "INI-012",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792070100000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05382",
+      "iniciativa_id": "INI-013",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792070100000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05383",
+      "iniciativa_id": "INI-014",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792070100000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05384",
+      "iniciativa_id": "INI-015",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792071000000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05400",
+      "iniciativa_id": "INI-001",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792074600000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05401",
+      "iniciativa_id": "INI-002",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792074600000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05402",
+      "iniciativa_id": "INI-003",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792074600000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05403",
+      "iniciativa_id": "INI-004",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792074600000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05404",
+      "iniciativa_id": "INI-005",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792075500000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05420",
+      "iniciativa_id": "INI-006",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792079100000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05421",
+      "iniciativa_id": "INI-007",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792079100000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05422",
+      "iniciativa_id": "INI-008",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792079100000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05423",
+      "iniciativa_id": "INI-009",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792079100000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05424",
+      "iniciativa_id": "INI-010",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792080000000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05440",
+      "iniciativa_id": "INI-011",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792083600000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05441",
+      "iniciativa_id": "INI-012",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792083600000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05442",
+      "iniciativa_id": "INI-013",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792083600000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05443",
+      "iniciativa_id": "INI-014",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792083600000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05444",
+      "iniciativa_id": "INI-015",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792084500000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05460",
+      "iniciativa_id": "INI-001",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792088100000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05461",
+      "iniciativa_id": "INI-002",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792088100000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05462",
+      "iniciativa_id": "INI-003",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792088100000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05463",
+      "iniciativa_id": "INI-004",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792088100000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05464",
+      "iniciativa_id": "INI-005",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792089000000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05480",
+      "iniciativa_id": "INI-006",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792092600000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05481",
+      "iniciativa_id": "INI-007",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792092600000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05482",
+      "iniciativa_id": "INI-008",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792092600000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05483",
+      "iniciativa_id": "INI-009",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792092600000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05484",
+      "iniciativa_id": "INI-010",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792093500000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05500",
+      "iniciativa_id": "INI-011",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792097100000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05501",
+      "iniciativa_id": "INI-012",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792097100000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05502",
+      "iniciativa_id": "INI-013",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792097100000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05503",
+      "iniciativa_id": "INI-014",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792097100000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05504",
+      "iniciativa_id": "INI-015",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792098000000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05520",
+      "iniciativa_id": "INI-001",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792101600000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05521",
+      "iniciativa_id": "INI-002",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792101600000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05522",
+      "iniciativa_id": "INI-003",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792101600000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05523",
+      "iniciativa_id": "INI-004",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792101600000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05524",
+      "iniciativa_id": "INI-005",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792102500000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05540",
+      "iniciativa_id": "INI-006",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792106100000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05541",
+      "iniciativa_id": "INI-007",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792106100000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05542",
+      "iniciativa_id": "INI-008",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792106100000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05543",
+      "iniciativa_id": "INI-009",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792106100000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05544",
+      "iniciativa_id": "INI-010",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792107000000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05560",
+      "iniciativa_id": "INI-011",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792110600000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05561",
+      "iniciativa_id": "INI-012",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792110600000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05562",
+      "iniciativa_id": "INI-013",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792110600000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05563",
+      "iniciativa_id": "INI-014",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792110600000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05564",
+      "iniciativa_id": "INI-015",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792111500000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05580",
+      "iniciativa_id": "INI-001",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792115100000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05581",
+      "iniciativa_id": "INI-002",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792115100000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05582",
+      "iniciativa_id": "INI-003",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792115100000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05583",
+      "iniciativa_id": "INI-004",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792115100000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05584",
+      "iniciativa_id": "INI-005",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792116000000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05600",
+      "iniciativa_id": "INI-006",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792119600000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05601",
+      "iniciativa_id": "INI-007",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792119600000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05602",
+      "iniciativa_id": "INI-008",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792119600000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05603",
+      "iniciativa_id": "INI-009",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792119600000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05604",
+      "iniciativa_id": "INI-010",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792120500000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05620",
+      "iniciativa_id": "INI-011",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792124100000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05621",
+      "iniciativa_id": "INI-012",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792124100000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05622",
+      "iniciativa_id": "INI-013",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792124100000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05623",
+      "iniciativa_id": "INI-014",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792124100000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05624",
+      "iniciativa_id": "INI-015",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792125000000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05640",
+      "iniciativa_id": "INI-001",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792128600000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05641",
+      "iniciativa_id": "INI-002",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792128600000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05642",
+      "iniciativa_id": "INI-003",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792128600000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05643",
+      "iniciativa_id": "INI-004",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792128600000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05644",
+      "iniciativa_id": "INI-005",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792129500000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05660",
+      "iniciativa_id": "INI-006",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792133100000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05661",
+      "iniciativa_id": "INI-007",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792133100000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05662",
+      "iniciativa_id": "INI-008",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792133100000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05663",
+      "iniciativa_id": "INI-009",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792133100000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05664",
+      "iniciativa_id": "INI-010",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792134000000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05680",
+      "iniciativa_id": "INI-011",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792137600000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05681",
+      "iniciativa_id": "INI-012",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792137600000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05682",
+      "iniciativa_id": "INI-013",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792137600000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05683",
+      "iniciativa_id": "INI-014",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792137600000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05684",
+      "iniciativa_id": "INI-015",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792138500000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05700",
+      "iniciativa_id": "INI-001",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792142100000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05701",
+      "iniciativa_id": "INI-002",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792142100000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05702",
+      "iniciativa_id": "INI-003",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792142100000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05703",
+      "iniciativa_id": "INI-004",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792142100000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05704",
+      "iniciativa_id": "INI-005",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792143000000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05720",
+      "iniciativa_id": "INI-006",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792146600000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05721",
+      "iniciativa_id": "INI-007",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792146600000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05722",
+      "iniciativa_id": "INI-008",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792146600000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05723",
+      "iniciativa_id": "INI-009",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792146600000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05724",
+      "iniciativa_id": "INI-010",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792147500000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05740",
+      "iniciativa_id": "INI-011",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792151100000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05741",
+      "iniciativa_id": "INI-012",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792151100000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05742",
+      "iniciativa_id": "INI-013",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792151100000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05743",
+      "iniciativa_id": "INI-014",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792151100000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05744",
+      "iniciativa_id": "INI-015",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792152000000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05760",
+      "iniciativa_id": "INI-001",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792155600000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05761",
+      "iniciativa_id": "INI-002",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792155600000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05762",
+      "iniciativa_id": "INI-003",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792155600000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05763",
+      "iniciativa_id": "INI-004",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792155600000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05764",
+      "iniciativa_id": "INI-005",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792156500000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05780",
+      "iniciativa_id": "INI-006",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792160100000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05781",
+      "iniciativa_id": "INI-007",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792160100000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05782",
+      "iniciativa_id": "INI-008",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792160100000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05783",
+      "iniciativa_id": "INI-009",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792160100000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05784",
+      "iniciativa_id": "INI-010",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792161000000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05800",
+      "iniciativa_id": "INI-011",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792164600000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05801",
+      "iniciativa_id": "INI-012",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792164600000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05802",
+      "iniciativa_id": "INI-013",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792164600000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05803",
+      "iniciativa_id": "INI-014",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792164600000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05804",
+      "iniciativa_id": "INI-015",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792165500000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05820",
+      "iniciativa_id": "INI-001",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792169100000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05821",
+      "iniciativa_id": "INI-002",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792169100000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05822",
+      "iniciativa_id": "INI-003",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792169100000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05823",
+      "iniciativa_id": "INI-004",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792169100000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05824",
+      "iniciativa_id": "INI-005",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792170000000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05840",
+      "iniciativa_id": "INI-006",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792173600000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05841",
+      "iniciativa_id": "INI-007",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792173600000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05842",
+      "iniciativa_id": "INI-008",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792173600000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05843",
+      "iniciativa_id": "INI-009",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792173600000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05844",
+      "iniciativa_id": "INI-010",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792174500000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05860",
+      "iniciativa_id": "INI-011",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792178100000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05861",
+      "iniciativa_id": "INI-012",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792178100000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05862",
+      "iniciativa_id": "INI-013",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792178100000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05863",
+      "iniciativa_id": "INI-014",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792178100000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05864",
+      "iniciativa_id": "INI-015",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792179000000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05880",
+      "iniciativa_id": "INI-001",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792182600000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05881",
+      "iniciativa_id": "INI-002",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792182600000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05882",
+      "iniciativa_id": "INI-003",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792182600000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05883",
+      "iniciativa_id": "INI-004",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792182600000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05884",
+      "iniciativa_id": "INI-005",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792183500000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05900",
+      "iniciativa_id": "INI-006",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792187100000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05901",
+      "iniciativa_id": "INI-007",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792187100000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05902",
+      "iniciativa_id": "INI-008",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792187100000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05903",
+      "iniciativa_id": "INI-009",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792187100000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05904",
+      "iniciativa_id": "INI-010",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792188000000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05920",
+      "iniciativa_id": "INI-011",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792191600000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05921",
+      "iniciativa_id": "INI-012",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792191600000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05922",
+      "iniciativa_id": "INI-013",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792191600000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05923",
+      "iniciativa_id": "INI-014",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792191600000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05924",
+      "iniciativa_id": "INI-015",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792192500000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05940",
+      "iniciativa_id": "INI-001",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792196100000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05941",
+      "iniciativa_id": "INI-002",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792196100000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05942",
+      "iniciativa_id": "INI-003",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792196100000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05943",
+      "iniciativa_id": "INI-004",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792196100000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05944",
+      "iniciativa_id": "INI-005",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792197000000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05960",
+      "iniciativa_id": "INI-006",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792200600000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05961",
+      "iniciativa_id": "INI-007",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792200600000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05962",
+      "iniciativa_id": "INI-008",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792200600000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05963",
+      "iniciativa_id": "INI-009",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792200600000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05964",
+      "iniciativa_id": "INI-010",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792201500000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05980",
+      "iniciativa_id": "INI-011",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792205100000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05981",
+      "iniciativa_id": "INI-012",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792205100000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05982",
+      "iniciativa_id": "INI-013",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792205100000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05983",
+      "iniciativa_id": "INI-014",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792205100000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-05984",
+      "iniciativa_id": "INI-015",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792206000000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-06000",
+      "iniciativa_id": "INI-001",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792209600000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-06001",
+      "iniciativa_id": "INI-002",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792209600000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-06002",
+      "iniciativa_id": "INI-003",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792209600000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-06003",
+      "iniciativa_id": "INI-004",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792209600000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-06004",
+      "iniciativa_id": "INI-005",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792210500000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-06020",
+      "iniciativa_id": "INI-006",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792214100000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-06021",
+      "iniciativa_id": "INI-007",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792214100000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-06022",
+      "iniciativa_id": "INI-008",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792214100000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-06023",
+      "iniciativa_id": "INI-009",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792214100000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-06024",
+      "iniciativa_id": "INI-010",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792215000000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-06040",
+      "iniciativa_id": "INI-011",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792218600000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-06041",
+      "iniciativa_id": "INI-012",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792218600000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-06042",
+      "iniciativa_id": "INI-013",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792218600000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-06043",
+      "iniciativa_id": "INI-014",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792218600000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-06044",
+      "iniciativa_id": "INI-015",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792219500000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-06060",
+      "iniciativa_id": "INI-001",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792223100000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-06061",
+      "iniciativa_id": "INI-002",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792223100000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-06062",
+      "iniciativa_id": "INI-003",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792223100000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-06063",
+      "iniciativa_id": "INI-004",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792223100000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-06064",
+      "iniciativa_id": "INI-005",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792224000000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-06080",
+      "iniciativa_id": "INI-006",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792227600000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-06081",
+      "iniciativa_id": "INI-007",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792227600000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-06082",
+      "iniciativa_id": "INI-008",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792227600000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-06083",
+      "iniciativa_id": "INI-009",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792227600000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-06084",
+      "iniciativa_id": "INI-010",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792228500000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-06100",
+      "iniciativa_id": "INI-011",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792232100000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-06101",
+      "iniciativa_id": "INI-012",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792232100000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-06102",
+      "iniciativa_id": "INI-013",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792232100000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-06103",
+      "iniciativa_id": "INI-014",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792232100000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-06104",
+      "iniciativa_id": "INI-015",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792233000000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-06120",
+      "iniciativa_id": "INI-001",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792236600000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-06121",
+      "iniciativa_id": "INI-002",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792236600000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-06122",
+      "iniciativa_id": "INI-003",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792236600000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-06123",
+      "iniciativa_id": "INI-004",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792236600000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-06124",
+      "iniciativa_id": "INI-005",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792237500000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-06140",
+      "iniciativa_id": "INI-006",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792241100000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-06141",
+      "iniciativa_id": "INI-007",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792241100000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-06142",
+      "iniciativa_id": "INI-008",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792241100000"
+        }
+      }
+    },
+    {
+      "_id": "BEN-06143",
+      "iniciativa_id": "INI-009",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1792241100000"
+        }
+      }
+    }
+  ],
+  "B": [
+    {
+      "_id": "BEN-00000",
+      "iniciativa_id": "INI-001",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-00097",
+      "iniciativa_id": "INI-008",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-00194",
+      "iniciativa_id": "INI-015",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-00291",
+      "iniciativa_id": "INI-007",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-00388",
+      "iniciativa_id": "INI-014",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-00485",
+      "iniciativa_id": "INI-006",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-00582",
+      "iniciativa_id": "INI-013",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-00679",
+      "iniciativa_id": "INI-005",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-00776",
+      "iniciativa_id": "INI-012",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-00873",
+      "iniciativa_id": "INI-004",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-00970",
+      "iniciativa_id": "INI-011",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-01067",
+      "iniciativa_id": "INI-003",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-01164",
+      "iniciativa_id": "INI-010",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-01261",
+      "iniciativa_id": "INI-002",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-01358",
+      "iniciativa_id": "INI-009",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-01455",
+      "iniciativa_id": "INI-001",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-01552",
+      "iniciativa_id": "INI-008",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-01649",
+      "iniciativa_id": "INI-015",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-01746",
+      "iniciativa_id": "INI-007",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-01843",
+      "iniciativa_id": "INI-014",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-01940",
+      "iniciativa_id": "INI-006",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-02037",
+      "iniciativa_id": "INI-013",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-02134",
+      "iniciativa_id": "INI-005",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-02231",
+      "iniciativa_id": "INI-012",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-02328",
+      "iniciativa_id": "INI-004",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-02425",
+      "iniciativa_id": "INI-011",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-02522",
+      "iniciativa_id": "INI-003",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-02619",
+      "iniciativa_id": "INI-010",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-02716",
+      "iniciativa_id": "INI-002",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-02813",
+      "iniciativa_id": "INI-009",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-02910",
+      "iniciativa_id": "INI-001",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-03007",
+      "iniciativa_id": "INI-008",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-03104",
+      "iniciativa_id": "INI-015",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-03201",
+      "iniciativa_id": "INI-007",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-03298",
+      "iniciativa_id": "INI-014",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-03395",
+      "iniciativa_id": "INI-006",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-03492",
+      "iniciativa_id": "INI-013",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-03589",
+      "iniciativa_id": "INI-005",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-03686",
+      "iniciativa_id": "INI-012",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-03783",
+      "iniciativa_id": "INI-004",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-03880",
+      "iniciativa_id": "INI-011",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-03977",
+      "iniciativa_id": "INI-003",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-04074",
+      "iniciativa_id": "INI-010",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-04171",
+      "iniciativa_id": "INI-002",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-04268",
+      "iniciativa_id": "INI-009",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-04365",
+      "iniciativa_id": "INI-001",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-04462",
+      "iniciativa_id": "INI-008",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-04559",
+      "iniciativa_id": "INI-015",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-04656",
+      "iniciativa_id": "INI-007",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-04753",
+      "iniciativa_id": "INI-014",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-04850",
+      "iniciativa_id": "INI-006",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-04947",
+      "iniciativa_id": "INI-013",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-05044",
+      "iniciativa_id": "INI-005",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-05141",
+      "iniciativa_id": "INI-012",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-05238",
+      "iniciativa_id": "INI-004",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-05335",
+      "iniciativa_id": "INI-011",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-05432",
+      "iniciativa_id": "INI-003",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-05529",
+      "iniciativa_id": "INI-010",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-05626",
+      "iniciativa_id": "INI-002",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-05723",
+      "iniciativa_id": "INI-009",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-05820",
+      "iniciativa_id": "INI-001",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-05917",
+      "iniciativa_id": "INI-008",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-06014",
+      "iniciativa_id": "INI-015",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-06111",
+      "iniciativa_id": "INI-007",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-06208",
+      "iniciativa_id": "INI-014",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-06305",
+      "iniciativa_id": "INI-006",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-06402",
+      "iniciativa_id": "INI-013",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-06499",
+      "iniciativa_id": "INI-005",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-06596",
+      "iniciativa_id": "INI-012",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-06693",
+      "iniciativa_id": "INI-004",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-06790",
+      "iniciativa_id": "INI-011",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-06887",
+      "iniciativa_id": "INI-003",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-06984",
+      "iniciativa_id": "INI-010",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-07081",
+      "iniciativa_id": "INI-002",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-07178",
+      "iniciativa_id": "INI-009",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-07275",
+      "iniciativa_id": "INI-001",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-07372",
+      "iniciativa_id": "INI-008",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-07469",
+      "iniciativa_id": "INI-015",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-07566",
+      "iniciativa_id": "INI-007",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-07663",
+      "iniciativa_id": "INI-014",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-07760",
+      "iniciativa_id": "INI-006",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-07857",
+      "iniciativa_id": "INI-013",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-07954",
+      "iniciativa_id": "INI-005",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-08051",
+      "iniciativa_id": "INI-012",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-08148",
+      "iniciativa_id": "INI-004",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-08245",
+      "iniciativa_id": "INI-011",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-08342",
+      "iniciativa_id": "INI-003",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-08439",
+      "iniciativa_id": "INI-010",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-08536",
+      "iniciativa_id": "INI-002",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-08633",
+      "iniciativa_id": "INI-009",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-08730",
+      "iniciativa_id": "INI-001",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-08827",
+      "iniciativa_id": "INI-008",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-08924",
+      "iniciativa_id": "INI-015",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-09021",
+      "iniciativa_id": "INI-007",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-09118",
+      "iniciativa_id": "INI-014",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-09215",
+      "iniciativa_id": "INI-006",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-09312",
+      "iniciativa_id": "INI-013",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-09409",
+      "iniciativa_id": "INI-005",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-09506",
+      "iniciativa_id": "INI-012",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-09603",
+      "iniciativa_id": "INI-004",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-09700",
+      "iniciativa_id": "INI-011",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-09797",
+      "iniciativa_id": "INI-003",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-09894",
+      "iniciativa_id": "INI-010",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-09991",
+      "iniciativa_id": "INI-002",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-10088",
+      "iniciativa_id": "INI-009",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-10185",
+      "iniciativa_id": "INI-001",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-10282",
+      "iniciativa_id": "INI-008",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-10379",
+      "iniciativa_id": "INI-015",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-10476",
+      "iniciativa_id": "INI-007",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-10573",
+      "iniciativa_id": "INI-014",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-10670",
+      "iniciativa_id": "INI-006",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-10767",
+      "iniciativa_id": "INI-013",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-10864",
+      "iniciativa_id": "INI-005",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-10961",
+      "iniciativa_id": "INI-012",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-11058",
+      "iniciativa_id": "INI-004",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-11155",
+      "iniciativa_id": "INI-011",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-11252",
+      "iniciativa_id": "INI-003",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-11349",
+      "iniciativa_id": "INI-010",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-11446",
+      "iniciativa_id": "INI-002",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-11543",
+      "iniciativa_id": "INI-009",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-11640",
+      "iniciativa_id": "INI-001",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-11737",
+      "iniciativa_id": "INI-008",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-11834",
+      "iniciativa_id": "INI-015",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-11931",
+      "iniciativa_id": "INI-007",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    }
+  ]
+}
