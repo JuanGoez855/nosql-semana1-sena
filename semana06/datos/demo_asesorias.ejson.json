@@ -1,0 +1,62 @@
+[
+  {
+    "_id": "DEMO-01",
+    "iniciativa_id": "DEMO-I-A",
+    "estado": "realizada",
+    "fecha_programada": {
+      "$date": "2026-09-12T13:00:00Z"
+    },
+    "fecha_realizacion": {
+      "$date": "2026-09-12T13:00:00Z"
+    },
+    "temas": [
+      "tema_1",
+      "tema_2"
+    ],
+    "iniciativa_snapshot": {
+      "sector": "economia_circular"
+    },
+    "fecha_fin": {
+      "$date": "2026-09-12T13:20:00Z"
+    }
+  },
+  {
+    "_id": "DEMO-02",
+    "iniciativa_id": "DEMO-I-A",
+    "estado": "realizada",
+    "fecha_programada": {
+      "$date": "2026-09-12T14:00:00Z"
+    },
+    "fecha_realizacion": {
+      "$date": "2026-09-12T14:00:00Z"
+    },
+    "temas": [
+      "tema_1"
+    ],
+    "iniciativa_snapshot": {
+      "sector": "economia_circular"
+    },
+    "fecha_fin": {
+      "$date": "2026-09-12T14:40:00Z"
+    }
+  },
+  {
+    "_id": "DEMO-03",
+    "iniciativa_id": "DEMO-I-X",
+    "estado": "realizada",
+    "fecha_programada": {
+      "$date": "2026-09-13T13:00:00Z"
+    },
+    "fecha_realizacion": {
+      "$date": "2026-09-13T13:00:00Z"
+    },
+    "temas": [
+      "tema_1",
+      "tema_2",
+      "tema_3"
+    ],
+    "iniciativa_snapshot": {
+      "sector": "tecnologia"
+    }
+  }
+]

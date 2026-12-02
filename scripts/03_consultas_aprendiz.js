@@ -13,8 +13,9 @@ printjson(I.find({estado: 'activa', $or: [{'perfil.atributos.tipo': 'web'}, {'pe
 print("=== C03: Iniciativas activas de EMP-001 ===");
 printjson(I.find({estado: 'activa', responsable_id: 'EMP-001'}, {_id: 1, nombre: 1, responsable_id: 1}).sort({_id: 1}).toArray());
 
-print("=== C04: Asesorías programadas virtuales (Octubre 2026 UTC) ===");
-printjson(A.find({estado: 'programada', modalidad: 'virtual', fecha_programada: {$gte: ISODate('2026-10-01T00:00:00Z'), $lt: ISODate('2026-11-01T00:00:00Z')}}, {_id: 1, iniciativa_id: 1, fecha_programada: 1, modalidad: 1}).sort({fecha_programada: 1, _id: 1}).toArray());
+print("=== C04: Asesorías programadas virtuales (Octubre 2026, hora de Bogotá) ===");
+// Corrección S06/A1: antes usaba límites UTC (00:00Z); octubre en Bogotá (UTC-5) va de 05:00Z a 05:00Z.
+printjson(A.find({estado: 'programada', modalidad: 'virtual', fecha_programada: {$gte: ISODate('2026-10-01T05:00:00Z'), $lt: ISODate('2026-11-01T05:00:00Z')}}, {_id: 1, iniciativa_id: 1, fecha_programada: 1, modalidad: 1}).sort({fecha_programada: 1, _id: 1}).toArray());
 
 print("=== C05: Historial de INI-001 (todos los estados) ===");
 printjson(A.find({iniciativa_id: 'INI-001'}, {_id: 1, estado: 1, fecha_programada: 1}).sort({fecha_programada: 1, _id: 1}).toArray());

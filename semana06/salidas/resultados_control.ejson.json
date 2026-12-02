@@ -1,0 +1,111 @@
+{
+  "contexto": {
+    "inicio": {
+      "$date": {
+        "$numberLong": "1788238800000"
+      }
+    },
+    "corte": {
+      "$date": {
+        "$numberLong": "1791291600000"
+      }
+    },
+    "zona": "America/Bogota",
+    "escenario": "control",
+    "dataset": "S06_UE_CONTROL",
+    "asesorias": "s06_control_asesorias",
+    "iniciativas": "s06_control_iniciativas"
+  },
+  "resultados": {
+    "R01": [
+      {
+        "asesorias": {
+          "$numberInt": "1"
+        },
+        "mes": "2026-09",
+        "sector": "alimentos"
+      },
+      {
+        "asesorias": {
+          "$numberInt": "1"
+        },
+        "mes": "2026-10",
+        "sector": "alimentos"
+      },
+      {
+        "asesorias": {
+          "$numberInt": "1"
+        },
+        "mes": "2026-10",
+        "sector": "economia_circular"
+      },
+      {
+        "asesorias": {
+          "$numberInt": "1"
+        },
+        "mes": "2026-10",
+        "sector": "tecnologia"
+      }
+    ],
+    "R02": [
+      {
+        "asesorias": {
+          "$numberInt": "2"
+        },
+        "iniciativa_id": "CTL-I-A",
+        "nombre": "Laboratorio Circular",
+        "coincide": true
+      },
+      {
+        "asesorias": {
+          "$numberInt": "2"
+        },
+        "iniciativa_id": "CTL-I-B",
+        "nombre": "Huerta Urbana",
+        "coincide": true
+      },
+      {
+        "asesorias": {
+          "$numberInt": "1"
+        },
+        "iniciativa_id": "CTL-I-X",
+        "nombre": "Sin coincidencia",
+        "coincide": false
+      }
+    ],
+    "R03": [
+      {
+        "iniciativa_id": "CTL-I-B",
+        "fecha_programada": {
+          "$date": {
+            "$numberLong": "1791291599000"
+          }
+        },
+        "asesoria_id": "CTL-05",
+        "atraso_horas": {
+          "$numberDouble": "0.0002777777777777778"
+        }
+      }
+    ],
+    "R04": [
+      {
+        "poblacion": {
+          "$numberInt": "4"
+        },
+        "n_valida": {
+          "$numberInt": "2"
+        },
+        "total_min": {
+          "$numberInt": "90"
+        },
+        "media_min": {
+          "$numberInt": "45"
+        },
+        "excluidas": [
+          "CTL-03",
+          "CTL-04"
+        ]
+      }
+    ]
+  }
+}

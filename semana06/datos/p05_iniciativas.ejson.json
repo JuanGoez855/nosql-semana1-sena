@@ -1,0 +1,362 @@
+[
+  {
+    "_id": "INI-001",
+    "dataset": "S05_UE_V1",
+    "schema_version": {
+      "$numberInt": "1"
+    },
+    "responsable_id": "EMP-001",
+    "nombre": "EcoEmpaque",
+    "sector": "economia_circular",
+    "etapa": "validacion",
+    "estado": "activa",
+    "perfil": {
+      "propuesta_valor": "Empaques reutilizables para comercios",
+      "atributos": {
+        "material": "fibra vegetal",
+        "canal": "b2b"
+      }
+    },
+    "intentos_contacto": {
+      "$numberInt": "0"
+    },
+    "contacto_alterno": null,
+    "diagnosticos": [
+      {
+        "area": "mercado",
+        "puntaje": {
+          "$numberInt": "40"
+        }
+      },
+      {
+        "area": "costos",
+        "puntaje": {
+          "$numberInt": "90"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "INI-002",
+    "dataset": "S05_UE_V1",
+    "schema_version": {
+      "$numberInt": "1"
+    },
+    "responsable_id": "EMP-002",
+    "nombre": "Sabores Locales",
+    "sector": "alimentos",
+    "etapa": "idea",
+    "estado": "activa",
+    "perfil": {
+      "propuesta_valor": "Solución ficticia de alimentos para comercios locales",
+      "atributos": {
+        "producto": "alimento empacado",
+        "canal": "venta_directa"
+      }
+    },
+    "intentos_contacto": {
+      "$numberInt": "0"
+    },
+    "diagnosticos": [
+      {
+        "area": "mercado",
+        "puntaje": {
+          "$numberInt": "85"
+        }
+      },
+      {
+        "area": "costos",
+        "puntaje": {
+          "$numberInt": "50"
+        }
+      }
+    ]
+  },
+  {
+    "_id": "INI-003",
+    "dataset": "S05_UE_V1",
+    "schema_version": {
+      "$numberInt": "1"
+    },
+    "responsable_id": "EMP-003",
+    "nombre": "Turno Ágil",
+    "sector": "tecnologia",
+    "etapa": "puesta_en_marcha",
+    "estado": "activa",
+    "perfil": {
+      "propuesta_valor": "Solución ficticia de tecnologia para comercios locales",
+      "atributos": {
+        "plataforma": "web",
+        "entrega": "saas"
+      }
+    },
+    "intentos_contacto": {
+      "$numberInt": "0"
+    },
+    "contacto_alterno": "canal-demo-03"
+  },
+  {
+    "_id": "INI-004",
+    "dataset": "S05_UE_V1",
+    "schema_version": {
+      "$numberInt": "1"
+    },
+    "responsable_id": "EMP-004",
+    "nombre": "ReUso Taller",
+    "sector": "economia_circular",
+    "etapa": "validacion",
+    "estado": "activa",
+    "perfil": {
+      "propuesta_valor": "Solución ficticia de economia_circular para comercios locales",
+      "atributos": {
+        "material": "fibra vegetal",
+        "canal": "b2b"
+      }
+    },
+    "intentos_contacto": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": "INI-005",
+    "dataset": "S05_UE_V1",
+    "schema_version": {
+      "$numberInt": "1"
+    },
+    "responsable_id": "EMP-005",
+    "nombre": "Cocina Cercana",
+    "sector": "alimentos",
+    "etapa": "idea",
+    "estado": "activa",
+    "perfil": {
+      "propuesta_valor": "Solución ficticia de alimentos para comercios locales",
+      "atributos": {
+        "producto": "alimento empacado",
+        "canal": "venta_directa"
+      }
+    },
+    "intentos_contacto": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": "INI-006",
+    "dataset": "S05_UE_V1",
+    "schema_version": {
+      "$numberInt": "1"
+    },
+    "responsable_id": "EMP-006",
+    "nombre": "Agenda Nube",
+    "sector": "tecnologia",
+    "etapa": "puesta_en_marcha",
+    "estado": "activa",
+    "perfil": {
+      "propuesta_valor": "Solución ficticia de tecnologia para comercios locales",
+      "atributos": {
+        "plataforma": "web",
+        "entrega": "saas"
+      }
+    },
+    "intentos_contacto": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": "INI-007",
+    "dataset": "S05_UE_V1",
+    "schema_version": {
+      "$numberInt": "1"
+    },
+    "responsable_id": "EMP-007",
+    "nombre": "Retorna Material",
+    "sector": "economia_circular",
+    "etapa": "validacion",
+    "estado": "activa",
+    "perfil": {
+      "propuesta_valor": "Solución ficticia de economia_circular para comercios locales",
+      "atributos": {
+        "material": "fibra vegetal",
+        "canal": "b2b"
+      }
+    },
+    "intentos_contacto": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": "INI-008",
+    "dataset": "S05_UE_V1",
+    "schema_version": {
+      "$numberInt": "1"
+    },
+    "responsable_id": "EMP-008",
+    "nombre": "Cacao de Barrio",
+    "sector": "alimentos",
+    "etapa": "idea",
+    "estado": "activa",
+    "perfil": {
+      "propuesta_valor": "Solución ficticia de alimentos para comercios locales",
+      "atributos": {
+        "producto": "alimento empacado",
+        "canal": "venta_directa"
+      }
+    },
+    "intentos_contacto": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": "INI-009",
+    "dataset": "S05_UE_V1",
+    "schema_version": {
+      "$numberInt": "1"
+    },
+    "responsable_id": "EMP-009",
+    "nombre": "Tienda Digital",
+    "sector": "tecnologia",
+    "etapa": "puesta_en_marcha",
+    "estado": "activa",
+    "perfil": {
+      "propuesta_valor": "Solución ficticia de tecnologia para comercios locales",
+      "atributos": {
+        "plataforma": "web",
+        "entrega": "saas"
+      }
+    },
+    "intentos_contacto": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": "INI-010",
+    "dataset": "S05_UE_V1",
+    "schema_version": {
+      "$numberInt": "1"
+    },
+    "responsable_id": "EMP-010",
+    "nombre": "Fibra Circular",
+    "sector": "economia_circular",
+    "etapa": "validacion",
+    "estado": "activa",
+    "perfil": {
+      "propuesta_valor": "Solución ficticia de economia_circular para comercios locales",
+      "atributos": {
+        "material": "fibra vegetal",
+        "canal": "b2b"
+      }
+    },
+    "intentos_contacto": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": "INI-011",
+    "dataset": "S05_UE_V1",
+    "schema_version": {
+      "$numberInt": "1"
+    },
+    "responsable_id": "EMP-001",
+    "nombre": "Huerta Lista",
+    "sector": "alimentos",
+    "etapa": "idea",
+    "estado": "archivada",
+    "perfil": {
+      "propuesta_valor": "Solución ficticia de alimentos para comercios locales",
+      "atributos": {
+        "producto": "alimento empacado",
+        "canal": "venta_directa"
+      }
+    },
+    "intentos_contacto": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": "INI-012",
+    "dataset": "S05_UE_V1",
+    "schema_version": {
+      "$numberInt": "1"
+    },
+    "responsable_id": "EMP-002",
+    "nombre": "Soporte Remoto",
+    "sector": "tecnologia",
+    "etapa": "puesta_en_marcha",
+    "estado": "archivada",
+    "perfil": {
+      "propuesta_valor": "Solución ficticia de tecnologia para comercios locales",
+      "atributos": {
+        "plataforma": "web",
+        "entrega": "saas"
+      }
+    },
+    "intentos_contacto": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": "INI-013",
+    "dataset": "S05_UE_V1",
+    "schema_version": {
+      "$numberInt": "1"
+    },
+    "responsable_id": "EMP-003",
+    "nombre": "Segunda Vida",
+    "sector": "economia_circular",
+    "etapa": "validacion",
+    "estado": "archivada",
+    "perfil": {
+      "propuesta_valor": "Solución ficticia de economia_circular para comercios locales",
+      "atributos": {
+        "material": "fibra vegetal",
+        "canal": "b2b"
+      }
+    },
+    "intentos_contacto": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": "INI-014",
+    "dataset": "S05_UE_V1",
+    "schema_version": {
+      "$numberInt": "1"
+    },
+    "responsable_id": "EMP-004",
+    "nombre": "Pan de Origen",
+    "sector": "alimentos",
+    "etapa": "idea",
+    "estado": "archivada",
+    "perfil": {
+      "propuesta_valor": "Solución ficticia de alimentos para comercios locales",
+      "atributos": {
+        "producto": "alimento empacado",
+        "canal": "venta_directa"
+      }
+    },
+    "intentos_contacto": {
+      "$numberInt": "0"
+    }
+  },
+  {
+    "_id": "INI-015",
+    "dataset": "S05_UE_V1",
+    "schema_version": {
+      "$numberInt": "1"
+    },
+    "responsable_id": "EMP-005",
+    "nombre": "Ruta Software",
+    "sector": "tecnologia",
+    "etapa": "puesta_en_marcha",
+    "estado": "archivada",
+    "perfil": {
+      "propuesta_valor": "Solución ficticia de tecnologia para comercios locales",
+      "atributos": {
+        "plataforma": "web",
+        "entrega": "saas"
+      }
+    },
+    "intentos_contacto": {
+      "$numberInt": "0"
+    }
+  }
+]

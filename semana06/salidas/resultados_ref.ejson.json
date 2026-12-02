@@ -1,0 +1,167 @@
+{
+  "contexto": {
+    "inicio": {
+      "$date": {
+        "$numberLong": "1788238800000"
+      }
+    },
+    "corte": {
+      "$date": {
+        "$numberLong": "1791291600000"
+      }
+    },
+    "zona": "America/Bogota",
+    "escenario": "ref",
+    "dataset": "S06_UE_REF",
+    "asesorias": "s06_ref_asesorias",
+    "iniciativas": "s06_ref_iniciativas"
+  },
+  "resultados": {
+    "R01": [
+      {
+        "asesorias": {
+          "$numberInt": "6"
+        },
+        "mes": "2026-09",
+        "sector": "alimentos"
+      },
+      {
+        "asesorias": {
+          "$numberInt": "4"
+        },
+        "mes": "2026-09",
+        "sector": "economia_circular"
+      },
+      {
+        "asesorias": {
+          "$numberInt": "5"
+        },
+        "mes": "2026-09",
+        "sector": "tecnologia"
+      }
+    ],
+    "R02": [
+      {
+        "asesorias": {
+          "$numberInt": "2"
+        },
+        "iniciativa_id": "INI-001",
+        "nombre": "EcoEmpaque",
+        "coincide": true
+      },
+      {
+        "asesorias": {
+          "$numberInt": "2"
+        },
+        "iniciativa_id": "INI-002",
+        "nombre": "Sabores Locales",
+        "coincide": true
+      },
+      {
+        "asesorias": {
+          "$numberInt": "2"
+        },
+        "iniciativa_id": "INI-003",
+        "nombre": "Turno Ágil",
+        "coincide": true
+      },
+      {
+        "asesorias": {
+          "$numberInt": "2"
+        },
+        "iniciativa_id": "INI-004",
+        "nombre": "ReUso Taller",
+        "coincide": true
+      },
+      {
+        "asesorias": {
+          "$numberInt": "2"
+        },
+        "iniciativa_id": "INI-005",
+        "nombre": "Cocina Cercana",
+        "coincide": true
+      }
+    ],
+    "R03": [
+      {
+        "iniciativa_id": "INI-001",
+        "fecha_programada": {
+          "$date": {
+            "$numberLong": "1790859600000"
+          }
+        },
+        "asesoria_id": "ASE-016",
+        "atraso_horas": {
+          "$numberInt": "120"
+        }
+      },
+      {
+        "iniciativa_id": "INI-002",
+        "fecha_programada": {
+          "$date": {
+            "$numberLong": "1790946000000"
+          }
+        },
+        "asesoria_id": "ASE-017",
+        "atraso_horas": {
+          "$numberInt": "96"
+        }
+      },
+      {
+        "iniciativa_id": "INI-003",
+        "fecha_programada": {
+          "$date": {
+            "$numberLong": "1791032400000"
+          }
+        },
+        "asesoria_id": "ASE-018",
+        "atraso_horas": {
+          "$numberInt": "72"
+        }
+      },
+      {
+        "iniciativa_id": "INI-004",
+        "fecha_programada": {
+          "$date": {
+            "$numberLong": "1791118800000"
+          }
+        },
+        "asesoria_id": "ASE-019",
+        "atraso_horas": {
+          "$numberInt": "48"
+        }
+      },
+      {
+        "iniciativa_id": "INI-005",
+        "fecha_programada": {
+          "$date": {
+            "$numberLong": "1791205200000"
+          }
+        },
+        "asesoria_id": "ASE-020",
+        "atraso_horas": {
+          "$numberInt": "24"
+        }
+      }
+    ],
+    "R04": [
+      {
+        "poblacion": {
+          "$numberInt": "15"
+        },
+        "n_valida": {
+          "$numberInt": "14"
+        },
+        "total_min": {
+          "$numberInt": "615"
+        },
+        "media_min": {
+          "$numberDouble": "43.92857142857143"
+        },
+        "excluidas": [
+          "ASE-015"
+        ]
+      }
+    ]
+  }
+}

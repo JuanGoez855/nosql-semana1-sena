@@ -9,7 +9,7 @@
 ---
 
 ## 📌 Descripción del Proyecto
-Este repositorio contiene la evolución técnica integral del proyecto de **Bases de Datos NoSQL**, abarcando desde el diagnóstico inicial (Semana 1), el modelado documental v1 (Semana 2), la implementación de operaciones CRUD y consultas analíticas avanzadas (Semana 3), hasta la **regulación con contratos y validación de esquemas JSON Schema, migración de esquemas v1 a v2, e intercambio de datos BSON/EJSON** (Semana 4 - E04).
+Este repositorio contiene la evolución técnica integral del proyecto de **Bases de Datos NoSQL**, abarcando desde el diagnóstico inicial (Semana 1), el modelado documental v1 (Semana 2), la implementación de operaciones CRUD y consultas analíticas avanzadas (Semana 3), la **regulación con contratos y validación de esquemas JSON Schema, migración de esquemas v1 a v2, e intercambio de datos BSON/EJSON** (Semana 4 - E04), hasta los **reportes con pipelines de agregación** (Semana 6 - E06).
 
 El sistema administra emprendedores, iniciativas de negocio, recursos de inventario y el historial de asesorías técnicas de la Unidad de Emprendimiento del SENA, garantizando consistencia, gobernanza de datos, trazabilidad y reproducibilidad mediante semillas en formato Extended JSON (EJSON).
 
@@ -22,7 +22,8 @@ diagnostico_nosql/
 ├── data/                               # Semilla de datos reproducible (E02/E04)
 │   ├── emprendedores.ejson.json        # 10 registros de emprendedores
 │   ├── iniciativas.ejson.json          # 15 registros de iniciativas con perfil embebido
-│   ├── recursos.ejson.json             # Registros de inventario de recursos de la UE
+│   ├── recursos_raw.ejson.json         # (Semana 4) Recursos de inventario sin limpiar
+│   ├── recursos_limpios.ejson.json     # (Semana 4) Recursos de inventario limpios
 │   └── asesorias.ejson.json            # 30 registros de asesorías (realizadas, programadas, canceladas)
 ├── docs/                               # Documentación técnica y de diseño
 │   ├── consultas_reglas_A3.md          # (Semana 1) Reglas de negocio y consultas iniciales
@@ -39,20 +40,27 @@ diagnostico_nosql/
 │   ├── 02_verificacion.png             # Confirmación de ejecución de scripts/03_verificar.js
 │   ├── 03_error_referencia.png         # Captura de detección de referencia rota (EMP-999)
 │   ├── 04_crud_tmp101.png              # Evidencia de práctica CRUD sobre documento temporal TMP-101
-│   ├── 05_consultas_diagnostico.png    # Evidencia de ejecución de consultas C01-C10 (Semana 3)
+│   ├── 05_consultas_parte1..4.png      # Evidencia de ejecución de consultas C01-C10 (Semana 3)
+│   ├── 06_verificacion_importacion.png # (Semana 4) Verificación de la importación BSON
 │   ├── 04_pruebas_validacion.png       # (Semana 4) Evidencia de matriz de 8 pruebas de validación aprobadas
 │   └── 05_migracion_v2.png             # (Semana 4) Evidencia de migración idempotente v1 -> v2
 ├── salidas/                            # Archivos exportados en formato canónico EJSON
+│   ├── iniciativas_antes.ejson.json    # (Semana 4) Iniciativas antes de migrar
 │   └── recursos.canonical.json         # Exportación canónica de recursos BSON
 ├── scripts/                            # Scripts de automatización en MongoDB Shell (mongosh)
 │   ├── 00_contrato.js                  # (Semana 4) Definición de esquemas $jsonSchema y reglas de negocio
 │   ├── 01_explorar.js                  # (Semana 1) Inserción y exploración inicial
+│   ├── 01_preparar.js                  # (Semana 4) Preparación de colecciones
+│   ├── 02_diagnosticar.js              # (Semana 4) Diagnóstico de calidad de recursos
 │   ├── 02_cargar_semilla.js            # (Semana 2) Carga idempotente con replaceOne/upsert
 │   ├── 03_verificar.js                 # (Semana 2) Chequeo de conteos e integridad de referencias
+│   ├── 03_cargar_limpios.js            # (Semana 4) Carga de recursos limpios
 │   ├── 03_consultas_aprendiz.js        # (Semana 3) Ejecución de las 10 consultas diagnósticas (C01-C10)
 │   ├── 04_pruebas_aprendiz.js          # (Semana 4) Matriz de 8 pruebas (V01-V03 aceptadas, I01-I05 rechazadas)
 │   ├── 05_migrar_copia.js              # (Semana 4) Migración de esquema v1 a v2 en colección duplicada
+│   ├── 06_preparar_importacion.js      # (Semana 4) Preparación de la importación
 │   └── 07_verificar_importacion.js     # (Semana 4) Verificación de fidelidad de tipos BSON en importación
+├── semana06/                         # (Semana 6) Reportes con agregación R01-R04 (E06), ver semana06/README.md
 ├── P1.py                               # (Semana 1) Corrección y lectura de JSON
 ├── P2.py                               # (Semana 1) Filtrado y manejo de nulos en Python
 ├── P3.py                               # (Semana 1) Consulta JOIN en SQLite
@@ -147,6 +155,21 @@ Ejecutar el siguiente script para comprobar que la importación se realizó corr
 ```javascript
 load('scripts/07_verificar_importacion.js');
 ```
+
+## 8. Reportes con agregación (Semana 6 - E06)
+
+Desde la carpeta `semana06/`, conectado a la base `emprendimiento_sena_s06`:
+
+```javascript
+load("scripts/01_preparar.js");      // una sola vez
+load("scripts/00_contexto.js");
+load("scripts/03_mis_pipelines.js");
+S06.ejecutar(MisReportesS06, "control");
+S06.ejecutar(MisReportesS06, "ref");
+load("scripts/04_regresion_p05.js"); // regresión de la corrección de C04
+```
+
+Detalle, reglas y resultados esperados en `semana06/README.md` y `semana06/entrega_E06.md`.
 
 ---
 

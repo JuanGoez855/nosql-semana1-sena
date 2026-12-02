@@ -1,0 +1,707 @@
+[
+  {
+    "_id": "ASE-001",
+    "dataset": "S05_UE_V1",
+    "schema_version": {
+      "$numberInt": "1"
+    },
+    "iniciativa_id": "INI-001",
+    "asesor_codigo": "ASESOR-01",
+    "estado": "realizada",
+    "modalidad": "virtual",
+    "fecha_programada": {
+      "$date": "2026-09-01T13:00:00Z"
+    },
+    "fecha_realizacion": {
+      "$date": "2026-09-01T13:00:00Z"
+    },
+    "temas": [
+      "propuesta de valor"
+    ],
+    "iniciativa_snapshot": {
+      "nombre": "EcoEmpaque",
+      "sector": "alimentos",
+      "capturado_en": {
+        "$date": "2026-09-01T13:00:00Z"
+      }
+    }
+  },
+  {
+    "_id": "ASE-002",
+    "dataset": "S05_UE_V1",
+    "schema_version": {
+      "$numberInt": "1"
+    },
+    "iniciativa_id": "INI-002",
+    "asesor_codigo": "ASESOR-02",
+    "estado": "realizada",
+    "modalidad": "presencial",
+    "fecha_programada": {
+      "$date": "2026-09-02T13:00:00Z"
+    },
+    "fecha_realizacion": {
+      "$date": "2026-09-02T13:00:00Z"
+    },
+    "temas": [
+      "validacion de clientes",
+      "canal de venta"
+    ],
+    "iniciativa_snapshot": {
+      "nombre": "Sabores Locales",
+      "sector": "alimentos",
+      "capturado_en": {
+        "$date": "2026-09-02T13:00:00Z"
+      }
+    }
+  },
+  {
+    "_id": "ASE-003",
+    "dataset": "S05_UE_V1",
+    "schema_version": {
+      "$numberInt": "1"
+    },
+    "iniciativa_id": "INI-003",
+    "asesor_codigo": "ASESOR-03",
+    "estado": "realizada",
+    "modalidad": "virtual",
+    "fecha_programada": {
+      "$date": "2026-09-03T13:00:00Z"
+    },
+    "fecha_realizacion": {
+      "$date": "2026-09-03T13:00:00Z"
+    },
+    "temas": [
+      "propuesta de valor"
+    ],
+    "iniciativa_snapshot": {
+      "nombre": "Turno Ágil",
+      "sector": "tecnologia",
+      "capturado_en": {
+        "$date": "2026-09-03T13:00:00Z"
+      }
+    }
+  },
+  {
+    "_id": "ASE-004",
+    "dataset": "S05_UE_V1",
+    "schema_version": {
+      "$numberInt": "1"
+    },
+    "iniciativa_id": "INI-004",
+    "asesor_codigo": "ASESOR-01",
+    "estado": "realizada",
+    "modalidad": "presencial",
+    "fecha_programada": {
+      "$date": "2026-09-04T13:00:00Z"
+    },
+    "fecha_realizacion": {
+      "$date": "2026-09-04T13:00:00Z"
+    },
+    "temas": [
+      "validacion de clientes",
+      "canal de venta"
+    ],
+    "iniciativa_snapshot": {
+      "nombre": "ReUso Taller",
+      "sector": "economia_circular",
+      "capturado_en": {
+        "$date": "2026-09-04T13:00:00Z"
+      }
+    }
+  },
+  {
+    "_id": "ASE-005",
+    "dataset": "S05_UE_V1",
+    "schema_version": {
+      "$numberInt": "1"
+    },
+    "iniciativa_id": "INI-005",
+    "asesor_codigo": "ASESOR-02",
+    "estado": "realizada",
+    "modalidad": "virtual",
+    "fecha_programada": {
+      "$date": "2026-09-05T13:00:00Z"
+    },
+    "fecha_realizacion": {
+      "$date": "2026-09-05T13:00:00Z"
+    },
+    "temas": [
+      "propuesta de valor"
+    ],
+    "iniciativa_snapshot": {
+      "nombre": "Cocina Cercana",
+      "sector": "alimentos",
+      "capturado_en": {
+        "$date": "2026-09-05T13:00:00Z"
+      }
+    }
+  },
+  {
+    "_id": "ASE-006",
+    "dataset": "S05_UE_V1",
+    "schema_version": {
+      "$numberInt": "1"
+    },
+    "iniciativa_id": "INI-006",
+    "asesor_codigo": "ASESOR-03",
+    "estado": "realizada",
+    "modalidad": "presencial",
+    "fecha_programada": {
+      "$date": "2026-09-06T13:00:00Z"
+    },
+    "fecha_realizacion": {
+      "$date": "2026-09-06T13:00:00Z"
+    },
+    "temas": [
+      "validacion de clientes",
+      "canal de venta"
+    ],
+    "iniciativa_snapshot": {
+      "nombre": "Agenda Nube",
+      "sector": "tecnologia",
+      "capturado_en": {
+        "$date": "2026-09-06T13:00:00Z"
+      }
+    }
+  },
+  {
+    "_id": "ASE-007",
+    "dataset": "S05_UE_V1",
+    "schema_version": {
+      "$numberInt": "1"
+    },
+    "iniciativa_id": "INI-007",
+    "asesor_codigo": "ASESOR-01",
+    "estado": "realizada",
+    "modalidad": "virtual",
+    "fecha_programada": {
+      "$date": "2026-09-07T13:00:00Z"
+    },
+    "fecha_realizacion": {
+      "$date": "2026-09-07T13:00:00Z"
+    },
+    "temas": [
+      "propuesta de valor"
+    ],
+    "iniciativa_snapshot": {
+      "nombre": "Retorna Material",
+      "sector": "economia_circular",
+      "capturado_en": {
+        "$date": "2026-09-07T13:00:00Z"
+      }
+    }
+  },
+  {
+    "_id": "ASE-008",
+    "dataset": "S05_UE_V1",
+    "schema_version": {
+      "$numberInt": "1"
+    },
+    "iniciativa_id": "INI-008",
+    "asesor_codigo": "ASESOR-02",
+    "estado": "realizada",
+    "modalidad": "presencial",
+    "fecha_programada": {
+      "$date": "2026-09-08T13:00:00Z"
+    },
+    "fecha_realizacion": {
+      "$date": "2026-09-08T13:00:00Z"
+    },
+    "temas": [
+      "validacion de clientes",
+      "canal de venta"
+    ],
+    "iniciativa_snapshot": {
+      "nombre": "Cacao de Barrio",
+      "sector": "alimentos",
+      "capturado_en": {
+        "$date": "2026-09-08T13:00:00Z"
+      }
+    }
+  },
+  {
+    "_id": "ASE-009",
+    "dataset": "S05_UE_V1",
+    "schema_version": {
+      "$numberInt": "1"
+    },
+    "iniciativa_id": "INI-009",
+    "asesor_codigo": "ASESOR-03",
+    "estado": "realizada",
+    "modalidad": "virtual",
+    "fecha_programada": {
+      "$date": "2026-09-09T13:00:00Z"
+    },
+    "fecha_realizacion": {
+      "$date": "2026-09-09T13:00:00Z"
+    },
+    "temas": [
+      "propuesta de valor"
+    ],
+    "iniciativa_snapshot": {
+      "nombre": "Tienda Digital",
+      "sector": "tecnologia",
+      "capturado_en": {
+        "$date": "2026-09-09T13:00:00Z"
+      }
+    }
+  },
+  {
+    "_id": "ASE-010",
+    "dataset": "S05_UE_V1",
+    "schema_version": {
+      "$numberInt": "1"
+    },
+    "iniciativa_id": "INI-010",
+    "asesor_codigo": "ASESOR-01",
+    "estado": "realizada",
+    "modalidad": "presencial",
+    "fecha_programada": {
+      "$date": "2026-09-10T13:00:00Z"
+    },
+    "fecha_realizacion": {
+      "$date": "2026-09-10T13:00:00Z"
+    },
+    "temas": [
+      "validacion de clientes",
+      "canal de venta"
+    ],
+    "iniciativa_snapshot": {
+      "nombre": "Fibra Circular",
+      "sector": "economia_circular",
+      "capturado_en": {
+        "$date": "2026-09-10T13:00:00Z"
+      }
+    }
+  },
+  {
+    "_id": "ASE-011",
+    "dataset": "S05_UE_V1",
+    "schema_version": {
+      "$numberInt": "1"
+    },
+    "iniciativa_id": "INI-011",
+    "asesor_codigo": "ASESOR-02",
+    "estado": "realizada",
+    "modalidad": "virtual",
+    "fecha_programada": {
+      "$date": "2026-09-11T13:00:00Z"
+    },
+    "fecha_realizacion": {
+      "$date": "2026-09-11T13:00:00Z"
+    },
+    "temas": [
+      "propuesta de valor"
+    ],
+    "iniciativa_snapshot": {
+      "nombre": "Huerta Lista",
+      "sector": "alimentos",
+      "capturado_en": {
+        "$date": "2026-09-11T13:00:00Z"
+      }
+    }
+  },
+  {
+    "_id": "ASE-012",
+    "dataset": "S05_UE_V1",
+    "schema_version": {
+      "$numberInt": "1"
+    },
+    "iniciativa_id": "INI-012",
+    "asesor_codigo": "ASESOR-03",
+    "estado": "realizada",
+    "modalidad": "presencial",
+    "fecha_programada": {
+      "$date": "2026-09-12T13:00:00Z"
+    },
+    "fecha_realizacion": {
+      "$date": "2026-09-12T13:00:00Z"
+    },
+    "temas": [
+      "validacion de clientes",
+      "canal de venta"
+    ],
+    "iniciativa_snapshot": {
+      "nombre": "Soporte Remoto",
+      "sector": "tecnologia",
+      "capturado_en": {
+        "$date": "2026-09-12T13:00:00Z"
+      }
+    }
+  },
+  {
+    "_id": "ASE-013",
+    "dataset": "S05_UE_V1",
+    "schema_version": {
+      "$numberInt": "1"
+    },
+    "iniciativa_id": "INI-013",
+    "asesor_codigo": "ASESOR-01",
+    "estado": "realizada",
+    "modalidad": "virtual",
+    "fecha_programada": {
+      "$date": "2026-09-13T13:00:00Z"
+    },
+    "fecha_realizacion": {
+      "$date": "2026-09-13T13:00:00Z"
+    },
+    "temas": [
+      "propuesta de valor"
+    ],
+    "iniciativa_snapshot": {
+      "nombre": "Segunda Vida",
+      "sector": "economia_circular",
+      "capturado_en": {
+        "$date": "2026-09-13T13:00:00Z"
+      }
+    }
+  },
+  {
+    "_id": "ASE-014",
+    "dataset": "S05_UE_V1",
+    "schema_version": {
+      "$numberInt": "1"
+    },
+    "iniciativa_id": "INI-014",
+    "asesor_codigo": "ASESOR-02",
+    "estado": "realizada",
+    "modalidad": "presencial",
+    "fecha_programada": {
+      "$date": "2026-09-14T13:00:00Z"
+    },
+    "fecha_realizacion": {
+      "$date": "2026-09-14T13:00:00Z"
+    },
+    "temas": [
+      "validacion de clientes",
+      "canal de venta"
+    ],
+    "iniciativa_snapshot": {
+      "nombre": "Pan de Origen",
+      "sector": "alimentos",
+      "capturado_en": {
+        "$date": "2026-09-14T13:00:00Z"
+      }
+    }
+  },
+  {
+    "_id": "ASE-015",
+    "dataset": "S05_UE_V1",
+    "schema_version": {
+      "$numberInt": "1"
+    },
+    "iniciativa_id": "INI-015",
+    "asesor_codigo": "ASESOR-03",
+    "estado": "realizada",
+    "modalidad": "virtual",
+    "fecha_programada": {
+      "$date": "2026-09-15T13:00:00Z"
+    },
+    "fecha_realizacion": {
+      "$date": "2026-09-15T13:00:00Z"
+    },
+    "temas": [
+      "propuesta de valor"
+    ],
+    "iniciativa_snapshot": {
+      "nombre": "Ruta Software",
+      "sector": "tecnologia",
+      "capturado_en": {
+        "$date": "2026-09-15T13:00:00Z"
+      }
+    }
+  },
+  {
+    "_id": "ASE-016",
+    "dataset": "S05_UE_V1",
+    "schema_version": {
+      "$numberInt": "1"
+    },
+    "iniciativa_id": "INI-001",
+    "asesor_codigo": "ASESOR-01",
+    "estado": "programada",
+    "modalidad": "presencial",
+    "fecha_programada": {
+      "$date": "2026-10-01T13:00:00Z"
+    },
+    "fecha_realizacion": null,
+    "temas": [
+      "validacion de clientes",
+      "canal de venta"
+    ],
+    "iniciativa_snapshot": null
+  },
+  {
+    "_id": "ASE-017",
+    "dataset": "S05_UE_V1",
+    "schema_version": {
+      "$numberInt": "1"
+    },
+    "iniciativa_id": "INI-002",
+    "asesor_codigo": "ASESOR-02",
+    "estado": "programada",
+    "modalidad": "virtual",
+    "fecha_programada": {
+      "$date": "2026-10-02T13:00:00Z"
+    },
+    "fecha_realizacion": null,
+    "temas": [
+      "propuesta de valor"
+    ],
+    "iniciativa_snapshot": null
+  },
+  {
+    "_id": "ASE-018",
+    "dataset": "S05_UE_V1",
+    "schema_version": {
+      "$numberInt": "1"
+    },
+    "iniciativa_id": "INI-003",
+    "asesor_codigo": "ASESOR-03",
+    "estado": "programada",
+    "modalidad": "presencial",
+    "fecha_programada": {
+      "$date": "2026-10-03T13:00:00Z"
+    },
+    "fecha_realizacion": null,
+    "temas": [
+      "validacion de clientes",
+      "canal de venta"
+    ],
+    "iniciativa_snapshot": null
+  },
+  {
+    "_id": "ASE-019",
+    "dataset": "S05_UE_V1",
+    "schema_version": {
+      "$numberInt": "1"
+    },
+    "iniciativa_id": "INI-004",
+    "asesor_codigo": "ASESOR-01",
+    "estado": "programada",
+    "modalidad": "virtual",
+    "fecha_programada": {
+      "$date": "2026-10-04T13:00:00Z"
+    },
+    "fecha_realizacion": null,
+    "temas": [
+      "propuesta de valor"
+    ],
+    "iniciativa_snapshot": null
+  },
+  {
+    "_id": "ASE-020",
+    "dataset": "S05_UE_V1",
+    "schema_version": {
+      "$numberInt": "1"
+    },
+    "iniciativa_id": "INI-005",
+    "asesor_codigo": "ASESOR-02",
+    "estado": "programada",
+    "modalidad": "presencial",
+    "fecha_programada": {
+      "$date": "2026-10-05T13:00:00Z"
+    },
+    "fecha_realizacion": null,
+    "temas": [
+      "validacion de clientes",
+      "canal de venta"
+    ],
+    "iniciativa_snapshot": null
+  },
+  {
+    "_id": "ASE-021",
+    "dataset": "S05_UE_V1",
+    "schema_version": {
+      "$numberInt": "1"
+    },
+    "iniciativa_id": "INI-006",
+    "asesor_codigo": "ASESOR-03",
+    "estado": "programada",
+    "modalidad": "virtual",
+    "fecha_programada": {
+      "$date": "2026-10-06T13:00:00Z"
+    },
+    "fecha_realizacion": null,
+    "temas": [
+      "propuesta de valor"
+    ],
+    "iniciativa_snapshot": null
+  },
+  {
+    "_id": "ASE-022",
+    "dataset": "S05_UE_V1",
+    "schema_version": {
+      "$numberInt": "1"
+    },
+    "iniciativa_id": "INI-007",
+    "asesor_codigo": "ASESOR-01",
+    "estado": "programada",
+    "modalidad": "presencial",
+    "fecha_programada": {
+      "$date": "2026-10-07T13:00:00Z"
+    },
+    "fecha_realizacion": null,
+    "temas": [
+      "validacion de clientes",
+      "canal de venta"
+    ],
+    "iniciativa_snapshot": null
+  },
+  {
+    "_id": "ASE-023",
+    "dataset": "S05_UE_V1",
+    "schema_version": {
+      "$numberInt": "1"
+    },
+    "iniciativa_id": "INI-008",
+    "asesor_codigo": "ASESOR-02",
+    "estado": "programada",
+    "modalidad": "virtual",
+    "fecha_programada": {
+      "$date": "2026-10-08T13:00:00Z"
+    },
+    "fecha_realizacion": null,
+    "temas": [
+      "propuesta de valor"
+    ],
+    "iniciativa_snapshot": null
+  },
+  {
+    "_id": "ASE-024",
+    "dataset": "S05_UE_V1",
+    "schema_version": {
+      "$numberInt": "1"
+    },
+    "iniciativa_id": "INI-009",
+    "asesor_codigo": "ASESOR-03",
+    "estado": "programada",
+    "modalidad": "presencial",
+    "fecha_programada": {
+      "$date": "2026-10-09T13:00:00Z"
+    },
+    "fecha_realizacion": null,
+    "temas": [
+      "validacion de clientes",
+      "canal de venta"
+    ],
+    "iniciativa_snapshot": null
+  },
+  {
+    "_id": "ASE-025",
+    "dataset": "S05_UE_V1",
+    "schema_version": {
+      "$numberInt": "1"
+    },
+    "iniciativa_id": "INI-010",
+    "asesor_codigo": "ASESOR-01",
+    "estado": "programada",
+    "modalidad": "virtual",
+    "fecha_programada": {
+      "$date": "2026-10-10T13:00:00Z"
+    },
+    "fecha_realizacion": null,
+    "temas": [
+      "propuesta de valor"
+    ],
+    "iniciativa_snapshot": null
+  },
+  {
+    "_id": "ASE-026",
+    "dataset": "S05_UE_V1",
+    "schema_version": {
+      "$numberInt": "1"
+    },
+    "iniciativa_id": "INI-011",
+    "asesor_codigo": "ASESOR-02",
+    "estado": "cancelada",
+    "modalidad": "presencial",
+    "fecha_programada": {
+      "$date": "2026-10-11T13:00:00Z"
+    },
+    "fecha_realizacion": null,
+    "temas": [
+      "validacion de clientes",
+      "canal de venta"
+    ],
+    "iniciativa_snapshot": null
+  },
+  {
+    "_id": "ASE-027",
+    "dataset": "S05_UE_V1",
+    "schema_version": {
+      "$numberInt": "1"
+    },
+    "iniciativa_id": "INI-012",
+    "asesor_codigo": "ASESOR-03",
+    "estado": "cancelada",
+    "modalidad": "virtual",
+    "fecha_programada": {
+      "$date": "2026-10-12T13:00:00Z"
+    },
+    "fecha_realizacion": null,
+    "temas": [
+      "propuesta de valor"
+    ],
+    "iniciativa_snapshot": null
+  },
+  {
+    "_id": "ASE-028",
+    "dataset": "S05_UE_V1",
+    "schema_version": {
+      "$numberInt": "1"
+    },
+    "iniciativa_id": "INI-013",
+    "asesor_codigo": "ASESOR-01",
+    "estado": "cancelada",
+    "modalidad": "presencial",
+    "fecha_programada": {
+      "$date": "2026-10-13T13:00:00Z"
+    },
+    "fecha_realizacion": null,
+    "temas": [
+      "validacion de clientes",
+      "canal de venta"
+    ],
+    "iniciativa_snapshot": null
+  },
+  {
+    "_id": "ASE-029",
+    "dataset": "S05_UE_V1",
+    "schema_version": {
+      "$numberInt": "1"
+    },
+    "iniciativa_id": "INI-014",
+    "asesor_codigo": "ASESOR-02",
+    "estado": "cancelada",
+    "modalidad": "virtual",
+    "fecha_programada": {
+      "$date": "2026-10-14T13:00:00Z"
+    },
+    "fecha_realizacion": null,
+    "temas": [
+      "propuesta de valor"
+    ],
+    "iniciativa_snapshot": null
+  },
+  {
+    "_id": "ASE-030",
+    "dataset": "S05_UE_V1",
+    "schema_version": {
+      "$numberInt": "1"
+    },
+    "iniciativa_id": "INI-015",
+    "asesor_codigo": "ASESOR-03",
+    "estado": "cancelada",
+    "modalidad": "presencial",
+    "fecha_programada": {
+      "$date": "2026-10-15T13:00:00Z"
+    },
+    "fecha_realizacion": null,
+    "temas": [
+      "validacion de clientes",
+      "canal de venta"
+    ],
+    "iniciativa_snapshot": null
+  }
+]

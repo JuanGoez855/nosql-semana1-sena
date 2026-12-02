@@ -1,0 +1,12 @@
+[
+  {
+    "_id": "CTL-I-A",
+    "nombre": "Laboratorio Circular",
+    "sector": "tecnologia"
+  },
+  {
+    "_id": "CTL-I-B",
+    "nombre": "Huerta Urbana",
+    "sector": "economia_circular"
+  }
+]

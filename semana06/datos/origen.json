@@ -1,0 +1,18 @@
+{
+  "fuente": "Kit Semana 05 NoSQL Unidad de Emprendimiento, semilla de referencia P05",
+  "dataset_original": "S05_UE_V1",
+  "archivos": {
+    "p05_iniciativas.ejson.json": {
+      "documentos": 15,
+      "sha256": "636ad697c9d824dbeb436a2122d778f36930302ff85a066dbbd95626e9f23b36"
+    },
+    "p05_asesorias.ejson.json": {
+      "documentos": 30,
+      "sha256": "b987d1f22a965a20b6ac27d7ec234e7174387e023fe24e0e029a7d1b001b1981"
+    }
+  },
+  "inicio_utc": "2026-09-01T05:00:00Z",
+  "corte_utc": "2026-10-06T13:00:00Z",
+  "zona": "America/Bogota",
+  "nota": "Estados ficticios interpretados al corte del ejercicio; cierres inventados exclusivamente para S06."
+}

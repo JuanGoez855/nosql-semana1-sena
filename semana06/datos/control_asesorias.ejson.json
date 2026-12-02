@@ -1,0 +1,134 @@
+[
+  {
+    "_id": "CTL-01",
+    "iniciativa_id": "CTL-I-A",
+    "estado": "realizada",
+    "fecha_programada": {
+      "$date": "2026-10-01T04:30:00Z"
+    },
+    "fecha_realizacion": {
+      "$date": "2026-10-01T04:30:00Z"
+    },
+    "temas": [
+      "tema_1",
+      "tema_2"
+    ],
+    "iniciativa_snapshot": {
+      "sector": "alimentos"
+    },
+    "fecha_fin": {
+      "$date": "2026-10-01T05:00:00Z"
+    }
+  },
+  {
+    "_id": "CTL-02",
+    "iniciativa_id": "CTL-I-A",
+    "estado": "realizada",
+    "fecha_programada": {
+      "$date": "2026-10-01T05:00:00Z"
+    },
+    "fecha_realizacion": {
+      "$date": "2026-10-01T05:00:00Z"
+    },
+    "temas": [
+      "tema_1"
+    ],
+    "iniciativa_snapshot": {
+      "sector": "alimentos"
+    },
+    "fecha_fin": {
+      "$date": "2026-10-01T06:00:00Z"
+    }
+  },
+  {
+    "_id": "CTL-03",
+    "iniciativa_id": "CTL-I-B",
+    "estado": "realizada",
+    "fecha_programada": {
+      "$date": "2026-10-02T13:00:00Z"
+    },
+    "fecha_realizacion": {
+      "$date": "2026-10-02T13:00:00Z"
+    },
+    "temas": [
+      "tema_1",
+      "tema_2",
+      "tema_3"
+    ],
+    "iniciativa_snapshot": {
+      "sector": "economia_circular"
+    }
+  },
+  {
+    "_id": "CTL-04",
+    "iniciativa_id": "CTL-I-X",
+    "estado": "realizada",
+    "fecha_programada": {
+      "$date": "2026-10-03T13:00:00Z"
+    },
+    "fecha_realizacion": {
+      "$date": "2026-10-03T13:00:00Z"
+    },
+    "temas": [
+      "tema_1"
+    ],
+    "iniciativa_snapshot": {
+      "sector": "tecnologia"
+    },
+    "fecha_fin": {
+      "$date": "2026-10-03T12:45:00Z"
+    }
+  },
+  {
+    "_id": "CTL-05",
+    "iniciativa_id": "CTL-I-B",
+    "estado": "programada",
+    "fecha_programada": {
+      "$date": "2026-10-06T12:59:59Z"
+    },
+    "fecha_realizacion": null,
+    "temas": [
+      "tema_1"
+    ],
+    "iniciativa_snapshot": null
+  },
+  {
+    "_id": "CTL-06",
+    "iniciativa_id": "CTL-I-B",
+    "estado": "programada",
+    "fecha_programada": {
+      "$date": "2026-10-06T13:00:00Z"
+    },
+    "fecha_realizacion": null,
+    "temas": [
+      "tema_1"
+    ],
+    "iniciativa_snapshot": null
+  },
+  {
+    "_id": "CTL-07",
+    "iniciativa_id": "CTL-I-A",
+    "estado": "cancelada",
+    "fecha_programada": {
+      "$date": "2026-10-04T13:00:00Z"
+    },
+    "fecha_realizacion": null,
+    "temas": [
+      "tema_1"
+    ],
+    "iniciativa_snapshot": null
+  },
+  {
+    "_id": "CTL-08",
+    "iniciativa_id": "CTL-I-A",
+    "estado": "programada",
+    "fecha_programada": {
+      "$date": "2026-10-06T13:00:01Z"
+    },
+    "fecha_realizacion": null,
+    "temas": [
+      "tema_1"
+    ],
+    "iniciativa_snapshot": null
+  }
+]
