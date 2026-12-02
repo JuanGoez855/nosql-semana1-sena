@@ -2,7 +2,7 @@
 
 Aprendiz / equipo: Juan Londoño  Fecha: 2026-12-02  Versión MongoDB y mongosh: 9.0.2 / 2.13.0
 Base y escenario: `emprendimiento_sena_s06` en `localhost:27017` (instancia local, sin credenciales en los comandos) · escenarios `control` y `ref`
-Commit o ruta reproducible: `semana06/scripts/03_mis_pipelines.js` · commit: __
+Commit o ruta reproducible: `semana06/scripts/03_mis_pipelines.js` · commit: fefec62
 
 Hallazgo P05 / cambio / consulta de regresión / resultado:
 - **Hallazgo:** la consulta C04 (`scripts/03_consultas_aprendiz.js`) filtraba "octubre 2026" con límites UTC (`2026-10-01T00:00Z` a `2026-11-01T00:00Z`). En Bogotá (UTC-5), octubre local empieza a las `05:00Z`.
