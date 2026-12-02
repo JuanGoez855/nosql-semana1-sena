@@ -1,0 +1,204 @@
+{
+  "antes": {
+    "cupo": {
+      "_id": "C-001",
+      "estado": "disponible",
+      "fecha_programada": {
+        "$date": "2026-12-01T14:00:00Z"
+      },
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    "asesorias": [],
+    "operaciones": []
+  },
+  "pasos": [
+    {
+      "comando": "python -m ue_s08.cli reservar --operacion RES-001 --cupo C-001 --iniciativa INI-001",
+      "codigo": 0,
+      "tipo": "resultado",
+      "salida": {
+        "asesoria_id": "A8-2068c7af-e808-575c-9e49-701abfdf21b5",
+        "cupo_id": "C-001",
+        "estado": "programada",
+        "repetida": false
+      }
+    },
+    {
+      "comando": "python -m ue_s08.cli reservar --operacion RES-001 --cupo C-001 --iniciativa INI-001",
+      "codigo": 0,
+      "tipo": "resultado",
+      "salida": {
+        "asesoria_id": "A8-2068c7af-e808-575c-9e49-701abfdf21b5",
+        "cupo_id": "C-001",
+        "estado": "programada",
+        "repetida": true
+      }
+    },
+    {
+      "comando": "python -m ue_s08.cli consultar --operacion RES-001",
+      "codigo": 0,
+      "tipo": "resultado",
+      "salida": {
+        "registrada": true,
+        "resultado": {
+          "asesoria_id": "A8-2068c7af-e808-575c-9e49-701abfdf21b5",
+          "cupo_id": "C-001",
+          "estado": "programada",
+          "repetida": false
+        }
+      }
+    },
+    {
+      "comando": "python -m ue_s08.cli reservar --operacion RES-001 --cupo C-001 --iniciativa INI-002",
+      "codigo": 2,
+      "tipo": "regla_de_negocio",
+      "salida": {
+        "tipo": "rechazo",
+        "mensaje": "Clave reutilizada con una solicitud diferente"
+      }
+    },
+    {
+      "comando": "python -m ue_s08.cli reservar --operacion RES-X --cupo {\"$ne\": null} --iniciativa INI-001",
+      "codigo": 2,
+      "tipo": "regla_de_negocio",
+      "salida": {
+        "tipo": "rechazo",
+        "mensaje": "Identificador inválido"
+      }
+    },
+    {
+      "comando": "python -m ue_s08.cli cancelar --operacion CAN-001 --cupo C-001 --iniciativa INI-001 --asesoria A8-2068c7af-e808-575c-9e49-701abfdf21b5",
+      "codigo": 0,
+      "tipo": "resultado",
+      "salida": {
+        "asesoria_id": "A8-2068c7af-e808-575c-9e49-701abfdf21b5",
+        "cupo_id": "C-001",
+        "estado": "cancelada",
+        "repetida": false
+      }
+    },
+    {
+      "comando": "python -m ue_s08.cli cancelar --operacion CAN-001 --cupo C-001 --iniciativa INI-001 --asesoria A8-2068c7af-e808-575c-9e49-701abfdf21b5",
+      "codigo": 0,
+      "tipo": "resultado",
+      "salida": {
+        "asesoria_id": "A8-2068c7af-e808-575c-9e49-701abfdf21b5",
+        "cupo_id": "C-001",
+        "estado": "cancelada",
+        "repetida": true
+      }
+    },
+    {
+      "comando": "python -m ue_s08.cli reservar --operacion RES-002 --cupo C-001 --iniciativa INI-002",
+      "codigo": 0,
+      "tipo": "resultado",
+      "salida": {
+        "asesoria_id": "A8-986101a2-7d46-56de-92a2-45adf9091f67",
+        "cupo_id": "C-001",
+        "estado": "programada",
+        "repetida": false
+      }
+    },
+    {
+      "comando": "python -m ue_s08.cli cancelar --operacion CAN-002 --cupo C-001 --iniciativa INI-001 --asesoria A8-2068c7af-e808-575c-9e49-701abfdf21b5",
+      "codigo": 2,
+      "tipo": "regla_de_negocio",
+      "salida": {
+        "tipo": "rechazo",
+        "mensaje": "Asesoría no cancelable para esta iniciativa"
+      }
+    },
+    {
+      "comando": "python -m ue_s08.cli consultar --operacion RES-001",
+      "codigo": 0,
+      "tipo": "resultado",
+      "salida": {
+        "registrada": true,
+        "resultado": {
+          "asesoria_id": "A8-2068c7af-e808-575c-9e49-701abfdf21b5",
+          "cupo_id": "C-001",
+          "estado": "programada",
+          "repetida": false
+        }
+      }
+    }
+  ],
+  "despues": {
+    "cupo": {
+      "_id": "C-001",
+      "estado": "reservado",
+      "fecha_programada": {
+        "$date": "2026-12-01T14:00:00Z"
+      },
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ],
+      "asesoria_id": "A8-986101a2-7d46-56de-92a2-45adf9091f67"
+    },
+    "asesorias": [
+      {
+        "_id": "A8-2068c7af-e808-575c-9e49-701abfdf21b5",
+        "id_operacion": "RES-001",
+        "iniciativa_id": "INI-001",
+        "estado": "cancelada"
+      },
+      {
+        "_id": "A8-986101a2-7d46-56de-92a2-45adf9091f67",
+        "id_operacion": "RES-002",
+        "iniciativa_id": "INI-002",
+        "estado": "programada"
+      }
+    ],
+    "operaciones": [
+      {
+        "_id": "CAN-001",
+        "solicitud": {
+          "accion": "cancelar",
+          "cupo_id": "C-001",
+          "iniciativa_id": "INI-001",
+          "asesoria_id": "A8-2068c7af-e808-575c-9e49-701abfdf21b5"
+        },
+        "resultado": {
+          "asesoria_id": "A8-2068c7af-e808-575c-9e49-701abfdf21b5",
+          "cupo_id": "C-001",
+          "estado": "cancelada",
+          "repetida": false
+        }
+      },
+      {
+        "_id": "RES-001",
+        "solicitud": {
+          "accion": "reservar",
+          "cupo_id": "C-001",
+          "iniciativa_id": "INI-001",
+          "asesoria_id": ""
+        },
+        "resultado": {
+          "asesoria_id": "A8-2068c7af-e808-575c-9e49-701abfdf21b5",
+          "cupo_id": "C-001",
+          "estado": "programada",
+          "repetida": false
+        }
+      },
+      {
+        "_id": "RES-002",
+        "solicitud": {
+          "accion": "reservar",
+          "cupo_id": "C-001",
+          "iniciativa_id": "INI-002",
+          "asesoria_id": ""
+        },
+        "resultado": {
+          "asesoria_id": "A8-986101a2-7d46-56de-92a2-45adf9091f67",
+          "cupo_id": "C-001",
+          "estado": "programada",
+          "repetida": false
+        }
+      }
+    ]
+  }
+}

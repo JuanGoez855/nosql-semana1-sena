@@ -1,0 +1,130 @@
+{
+  "defecto": {
+    "cupo": "DEF-576c8827473c",
+    "antes": {
+      "cupo": {
+        "_id": "DEF-576c8827473c",
+        "estado": "disponible",
+        "fecha_programada": {
+          "$date": "2026-12-02T14:00:00Z"
+        },
+        "temas": [
+          "flujo_de_caja"
+        ]
+      },
+      "asesorias": [],
+      "operaciones": []
+    },
+    "respuestas": [
+      {
+        "hilo": 0,
+        "resultado": "exito_confirmado",
+        "asesoria_id": "DEF-A0-b98df02d"
+      },
+      {
+        "hilo": 1,
+        "resultado": "error_indice_unico_uq_cupo_activo",
+        "asesoria_id": "DEF-A1-7229d0dc"
+      }
+    ],
+    "despues": {
+      "cupo": {
+        "_id": "DEF-576c8827473c",
+        "estado": "reservado",
+        "fecha_programada": {
+          "$date": "2026-12-02T14:00:00Z"
+        },
+        "temas": [
+          "flujo_de_caja"
+        ],
+        "asesoria_id": "DEF-A1-7229d0dc"
+      },
+      "asesorias": [
+        {
+          "_id": "DEF-A0-b98df02d",
+          "id_operacion": "DEF-OP-DEF-A0-b98df02d",
+          "iniciativa_id": "INI-001",
+          "estado": "programada"
+        }
+      ],
+      "operaciones": []
+    },
+    "invariante": {
+      "cupo_apunta_a_asesoria_valida": false,
+      "asesorias_programadas": 1,
+      "cumple": false
+    }
+  },
+  "correccion": {
+    "cupo": "COR-54dea4bcbfa2",
+    "antes": {
+      "cupo": {
+        "_id": "COR-54dea4bcbfa2",
+        "estado": "disponible",
+        "fecha_programada": {
+          "$date": "2026-12-02T14:00:00Z"
+        },
+        "temas": [
+          "flujo_de_caja"
+        ]
+      },
+      "asesorias": [],
+      "operaciones": []
+    },
+    "respuestas": [
+      {
+        "hilo": 0,
+        "resultado": "exito_confirmado",
+        "asesoria_id": "A8-685df8f4-a458-5666-a5ea-a783cfd04dc7"
+      },
+      {
+        "hilo": 1,
+        "resultado": "rechazo",
+        "mensaje": "Cupo no disponible"
+      }
+    ],
+    "despues": {
+      "cupo": {
+        "_id": "COR-54dea4bcbfa2",
+        "estado": "reservado",
+        "fecha_programada": {
+          "$date": "2026-12-02T14:00:00Z"
+        },
+        "temas": [
+          "flujo_de_caja"
+        ],
+        "asesoria_id": "A8-685df8f4-a458-5666-a5ea-a783cfd04dc7"
+      },
+      "asesorias": [
+        {
+          "_id": "A8-685df8f4-a458-5666-a5ea-a783cfd04dc7",
+          "id_operacion": "DEF-RES-COR-54dea4bcbfa2-0",
+          "iniciativa_id": "INI-001",
+          "estado": "programada"
+        }
+      ],
+      "operaciones": [
+        {
+          "_id": "DEF-RES-COR-54dea4bcbfa2-0",
+          "solicitud": {
+            "accion": "reservar",
+            "cupo_id": "COR-54dea4bcbfa2",
+            "iniciativa_id": "INI-001",
+            "asesoria_id": ""
+          },
+          "resultado": {
+            "asesoria_id": "A8-685df8f4-a458-5666-a5ea-a783cfd04dc7",
+            "cupo_id": "COR-54dea4bcbfa2",
+            "estado": "programada",
+            "repetida": false
+          }
+        }
+      ]
+    },
+    "invariante": {
+      "cupo_apunta_a_asesoria_valida": true,
+      "asesorias_programadas": 1,
+      "cumple": true
+    }
+  }
+}

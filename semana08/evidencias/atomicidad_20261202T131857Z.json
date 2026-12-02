@@ -1,0 +1,308 @@
+{
+  "solo_id": {
+    "rondas": [
+      {
+        "doc": "AD-87ba645813aa4241863f5282278e3d39",
+        "antes": {
+          "_id": "AD-87ba645813aa4241863f5282278e3d39",
+          "estado": "disponible"
+        },
+        "respuestas": [
+          {
+            "hilo": 0,
+            "leyo": "disponible",
+            "modified_count": 1,
+            "confirmo_exito": true
+          },
+          {
+            "hilo": 1,
+            "leyo": "disponible",
+            "modified_count": 1,
+            "confirmo_exito": true
+          }
+        ],
+        "despues": {
+          "_id": "AD-87ba645813aa4241863f5282278e3d39",
+          "estado": "reservado",
+          "ganador": 0
+        },
+        "exitos_confirmados": 2
+      },
+      {
+        "doc": "AD-437d2763df7e4413bd783004d9da60a8",
+        "antes": {
+          "_id": "AD-437d2763df7e4413bd783004d9da60a8",
+          "estado": "disponible"
+        },
+        "respuestas": [
+          {
+            "hilo": 0,
+            "leyo": "disponible",
+            "modified_count": 1,
+            "confirmo_exito": true
+          },
+          {
+            "hilo": 1,
+            "leyo": "disponible",
+            "modified_count": 1,
+            "confirmo_exito": true
+          }
+        ],
+        "despues": {
+          "_id": "AD-437d2763df7e4413bd783004d9da60a8",
+          "estado": "reservado",
+          "ganador": 1
+        },
+        "exitos_confirmados": 2
+      },
+      {
+        "doc": "AD-80b2e3114dda47739060d9d337f2f643",
+        "antes": {
+          "_id": "AD-80b2e3114dda47739060d9d337f2f643",
+          "estado": "disponible"
+        },
+        "respuestas": [
+          {
+            "hilo": 0,
+            "leyo": "disponible",
+            "modified_count": 1,
+            "confirmo_exito": true
+          },
+          {
+            "hilo": 1,
+            "leyo": "disponible",
+            "modified_count": 1,
+            "confirmo_exito": true
+          }
+        ],
+        "despues": {
+          "_id": "AD-80b2e3114dda47739060d9d337f2f643",
+          "estado": "reservado",
+          "ganador": 1
+        },
+        "exitos_confirmados": 2
+      },
+      {
+        "doc": "AD-9332763791d24be8a45f3fc74c727c19",
+        "antes": {
+          "_id": "AD-9332763791d24be8a45f3fc74c727c19",
+          "estado": "disponible"
+        },
+        "respuestas": [
+          {
+            "hilo": 0,
+            "leyo": "disponible",
+            "modified_count": 1,
+            "confirmo_exito": true
+          },
+          {
+            "hilo": 1,
+            "leyo": "disponible",
+            "modified_count": 1,
+            "confirmo_exito": true
+          }
+        ],
+        "despues": {
+          "_id": "AD-9332763791d24be8a45f3fc74c727c19",
+          "estado": "reservado",
+          "ganador": 1
+        },
+        "exitos_confirmados": 2
+      },
+      {
+        "doc": "AD-dae2f6b526a74d7cb36974f67d426813",
+        "antes": {
+          "_id": "AD-dae2f6b526a74d7cb36974f67d426813",
+          "estado": "disponible"
+        },
+        "respuestas": [
+          {
+            "hilo": 0,
+            "leyo": "disponible",
+            "modified_count": 1,
+            "confirmo_exito": true
+          },
+          {
+            "hilo": 1,
+            "leyo": "disponible",
+            "modified_count": 1,
+            "confirmo_exito": true
+          }
+        ],
+        "despues": {
+          "_id": "AD-dae2f6b526a74d7cb36974f67d426813",
+          "estado": "reservado",
+          "ganador": 1
+        },
+        "exitos_confirmados": 2
+      }
+    ],
+    "exitos_por_ronda": [
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "ganador_final_por_ronda": [
+      0,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  "condicional": {
+    "rondas": [
+      {
+        "doc": "AD-678cee3e808646ff9afffb32afee1264",
+        "antes": {
+          "_id": "AD-678cee3e808646ff9afffb32afee1264",
+          "estado": "disponible"
+        },
+        "respuestas": [
+          {
+            "hilo": 0,
+            "leyo": "disponible",
+            "modified_count": 0,
+            "confirmo_exito": false
+          },
+          {
+            "hilo": 1,
+            "leyo": "disponible",
+            "modified_count": 1,
+            "confirmo_exito": true
+          }
+        ],
+        "despues": {
+          "_id": "AD-678cee3e808646ff9afffb32afee1264",
+          "estado": "reservado",
+          "ganador": 1
+        },
+        "exitos_confirmados": 1
+      },
+      {
+        "doc": "AD-0aa2424107184825a5077521e1968e78",
+        "antes": {
+          "_id": "AD-0aa2424107184825a5077521e1968e78",
+          "estado": "disponible"
+        },
+        "respuestas": [
+          {
+            "hilo": 0,
+            "leyo": "disponible",
+            "modified_count": 0,
+            "confirmo_exito": false
+          },
+          {
+            "hilo": 1,
+            "leyo": "disponible",
+            "modified_count": 1,
+            "confirmo_exito": true
+          }
+        ],
+        "despues": {
+          "_id": "AD-0aa2424107184825a5077521e1968e78",
+          "estado": "reservado",
+          "ganador": 1
+        },
+        "exitos_confirmados": 1
+      },
+      {
+        "doc": "AD-232efdf895f547008926e4af26ee859c",
+        "antes": {
+          "_id": "AD-232efdf895f547008926e4af26ee859c",
+          "estado": "disponible"
+        },
+        "respuestas": [
+          {
+            "hilo": 0,
+            "leyo": "disponible",
+            "modified_count": 0,
+            "confirmo_exito": false
+          },
+          {
+            "hilo": 1,
+            "leyo": "disponible",
+            "modified_count": 1,
+            "confirmo_exito": true
+          }
+        ],
+        "despues": {
+          "_id": "AD-232efdf895f547008926e4af26ee859c",
+          "estado": "reservado",
+          "ganador": 1
+        },
+        "exitos_confirmados": 1
+      },
+      {
+        "doc": "AD-3203811fe04741d0aaddf8d9f4ce4a76",
+        "antes": {
+          "_id": "AD-3203811fe04741d0aaddf8d9f4ce4a76",
+          "estado": "disponible"
+        },
+        "respuestas": [
+          {
+            "hilo": 0,
+            "leyo": "disponible",
+            "modified_count": 1,
+            "confirmo_exito": true
+          },
+          {
+            "hilo": 1,
+            "leyo": "disponible",
+            "modified_count": 0,
+            "confirmo_exito": false
+          }
+        ],
+        "despues": {
+          "_id": "AD-3203811fe04741d0aaddf8d9f4ce4a76",
+          "estado": "reservado",
+          "ganador": 0
+        },
+        "exitos_confirmados": 1
+      },
+      {
+        "doc": "AD-79fe9323f5c44c358d21691baa39e9b9",
+        "antes": {
+          "_id": "AD-79fe9323f5c44c358d21691baa39e9b9",
+          "estado": "disponible"
+        },
+        "respuestas": [
+          {
+            "hilo": 0,
+            "leyo": "disponible",
+            "modified_count": 0,
+            "confirmo_exito": false
+          },
+          {
+            "hilo": 1,
+            "leyo": "disponible",
+            "modified_count": 1,
+            "confirmo_exito": true
+          }
+        ],
+        "despues": {
+          "_id": "AD-79fe9323f5c44c358d21691baa39e9b9",
+          "estado": "reservado",
+          "ganador": 1
+        },
+        "exitos_confirmados": 1
+      }
+    ],
+    "exitos_por_ronda": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "ganador_final_por_ronda": [
+      1,
+      1,
+      1,
+      0,
+      1
+    ]
+  }
+}

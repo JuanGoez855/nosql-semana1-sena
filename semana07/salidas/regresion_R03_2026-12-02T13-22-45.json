@@ -1,0 +1,22 @@
+{
+  "control": {
+    "filas": 1,
+    "ids": [
+      "CTL-05"
+    ],
+    "igualAE06": true,
+    "salidaE06": "../semana06/salidas/resultados_control.ejson.json"
+  },
+  "ref": {
+    "filas": 5,
+    "ids": [
+      "ASE-016",
+      "ASE-017",
+      "ASE-018",
+      "ASE-019",
+      "ASE-020"
+    ],
+    "igualAE06": true,
+    "salidaE06": "../semana06/salidas/resultados_ref.ejson.json"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "fuente": {
+    "base": "emprendimiento_sena_s07",
+    "coleccion": "s07_carga_asesorias",
+    "dataset": "S07_UE_EMULADA",
+    "ventanaA": [
+      {
+        "$date": "2026-10-15T13:00:00Z"
+      },
+      {
+        "$date": "2026-10-17T13:00:00Z"
+      }
+    ],
+    "ordenA": "fecha_programada, _id",
+    "ordenB": "_id",
+    "proyeccionA": [
+      "_id",
+      "fecha_programada",
+      "iniciativa_id"
+    ],
+    "proyeccionB": [
+      "_id",
+      "iniciativa_id",
+      "temas"
+    ]
+  },
+  "A": {
+    "esperadas": 194,
+    "obtenidas": 194,
+    "iguales": true,
+    "primeraDiferencia": null
+  },
+  "B": {
+    "esperadas": 124,
+    "obtenidas": 124,
+    "iguales": true,
+    "primeraDiferencia": null
+  },
+  "paginacion": {
+    "pagina1": [
+      "BEN-05380",
+      "BEN-05381",
+      "BEN-05382",
+      "BEN-05383",
+      "BEN-05384",
+      "BEN-05400",
+      "BEN-05401"
+    ],
+    "pagina2": [
+      "BEN-05402",
+      "BEN-05403",
+      "BEN-05404",
+      "BEN-05420",
+      "BEN-05421",
+      "BEN-05422",
+      "BEN-05423"
+    ],
+    "igualPagina1E07": true,
+    "igualPagina2E07": true,
+    "empateEnElLimite": true,
+    "paginasRecorridas": 28
+  },
+  "regresionTokenSoloFecha": {
+    "pagina2": [
+      "BEN-05404",
+      "BEN-05420",
+      "BEN-05421",
+      "BEN-05422",
+      "BEN-05423",
+      "BEN-05424",
+      "BEN-05440"
+    ],
+    "citasPerdidas": [
+      "BEN-05402",
+      "BEN-05403"
+    ]
+  }
+}

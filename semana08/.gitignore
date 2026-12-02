@@ -1,0 +1,6 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+# Adaptación: las evidencias (evidencias/*.json y *.txt) SÍ se versionan porque
+# E08 exige resultados antes/después. Los scripts no escriben URI ni contraseñas.
